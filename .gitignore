@@ -1,0 +1,7 @@
+# Original split source files (merged into fiszki.json)
+fiszki-1-43.json
+fiszki-43-87.json
+fiszki-87-130.json
+
+.DS_Store
+Thumbs.db

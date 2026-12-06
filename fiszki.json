@@ -1,0 +1,2710 @@
+{
+  "title": "Geriatria — fiszki egzaminacyjne",
+  "total_cards": 225,
+  "categories": [
+    "Podstawy geriatrii i demografia",
+    "Zmiany fizjologiczne w starości",
+    "Starość a choroba i zespoły geriatryczne",
+    "Farmakoterapia i zespół jatrogenny",
+    "Kompleksowa Ocena Geriatryczna (KOG / COG)",
+    "Depresja w wieku podeszłym",
+    "Choroba Parkinsona",
+    "Otępienie i choroba Alzheimera",
+    "Zaburzenia świadomości (majaczenie / delirium)",
+    "Stany nagłe w geriatrii",
+    "Trombektomia mechaniczna",
+    "Zawał mięśnia sercowego",
+    "Zespół słabości (Frailty)",
+    "Majaczenie (Delirium)",
+    "Osteoporoza",
+    "Choroba zwyrodnieniowa stawów (ChZS)",
+    "Zesztywniające zapalenie stawów kręgosłupa (ZZSK)",
+    "Reumatoidalne zapalenie stawów (RZS)",
+    "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+    "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+    "Choroby nowotworowe u osób starszych i opieka pielęgniarska"
+  ],
+  "flashcards": [
+    {
+      "id": 1,
+      "category": "Podstawy geriatrii i demografia",
+      "front": "Czym różni się geriatria od gerontologii?",
+      "back": "Geriatria to dział medycyny (część gerontologii) zajmujący się biologią starzenia oraz profilaktyką i leczeniem chorób wieku starczego (ważne: metody niefarmakologiczne bez działań niepożądanych). Gerontologia to szersza dziedzina naukowa badająca nie tylko medyczne, ale też biologiczne, psychologiczne i społeczne problemy starzenia się jednostek i społeczeństw.",
+      "high_priority": true,
+      "page": 1,
+      "source": "str. 1–43",
+      "tags": [
+        "definicje",
+        "podstawy"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Podstawy geriatrii i demografia",
+      "front": "Jak dzielimy starość według WHO (przedziały wiekowe)?",
+      "back": "• 65–75 r.ż. – wiek podeszły (wczesna starość)\n• 75–90 r.ż. – wiek starczy (późna starość)\n• ≥90 r.ż. – wiek sędziwy (długowieczność)",
+      "high_priority": true,
+      "page": 1,
+      "source": "str. 1–43",
+      "tags": [
+        "WHO",
+        "klasyfikacja"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Podstawy geriatrii i demografia",
+      "front": "Kiedy mówimy o „starym społeczeństwie” i jakie są prognozy demograficzne dla Polski?",
+      "back": "Stare społeczeństwo to takie, w którym ponad 7% ludności stanowią osoby 65+.\nW Polsce:\n• 65+: 2008 – 13,5%, 2060 – 36,1%\n• 80+: obecnie 3%, 2060 – 13%",
+      "high_priority": true,
+      "page": 1,
+      "source": "str. 1–43",
+      "tags": [
+        "demografia",
+        "liczby"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Podstawy geriatrii i demografia",
+      "front": "Co to jest kaskada geriatryczna?",
+      "back": "Ciąg objawów wynikających wzajemnie z siebie, w którym pozornie mały problem zdrowotny prowadzi lawinowo do niepełnosprawności.",
+      "high_priority": true,
+      "page": 1,
+      "source": "str. 1–43",
+      "tags": [
+        "definicje",
+        "kaskada"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "Jaka jest relacja między katabolizmem a anabolizmem w starości i o ile procent zmniejszają się główne funkcje ustrojowe?",
+      "back": "KATABOLIZM > ANABOLIZM.\nU osób starszych zmniejsza się:\n• przemiana materii o ok. 40–50%\n• objętość wyrzutowa serca o ponad 20%\n• pojemność życiowa płuc o ponad 40%\n• filtracja nerek o ok. 50%",
+      "high_priority": true,
+      "page": 1,
+      "source": "str. 1–43",
+      "tags": [
+        "fizjologia",
+        "liczby"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "Jakie zmiany zachodzą w skórze w procesie starzenia?",
+      "back": "• Wiotka, pomarszczona, szorstka, utrata elastyczności, łuszczący się i zrogowaciały naskórek\n• Brunatne przebarwienia (niejednolite wydzielanie melaniny)\n• Zmniejszenie ilości tkanki podskórnej i ścieńczenie naskórka\n• Kruchość powierzchownych naczyń krwionośnych\n• Zanik gruczołów potowych",
+      "high_priority": false,
+      "page": 1,
+      "source": "str. 1–43",
+      "tags": [
+        "skóra"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "Jakie zmiany zachodzą w kościach i krążkach międzykręgowych w starości?",
+      "back": "• Kości: osteopenia/osteoporoza (starcza osteoporoza 4× częściej u kobiet), cieńczeje istota zbita, poszerza się gąbczasta, ubywa substancji organicznych, wapnia i fosforu → kruchość i złamania.\n• Krążki międzykręgowe: uwodnienie jądra miażdżystego spada z 90% do <70% → dyskopatie, spłaszczenie kręgów i chrząstek → zmniejszenie wzrostu o kilka cm.",
+      "high_priority": false,
+      "page": 2,
+      "source": "str. 1–43",
+      "tags": [
+        "układ kostny",
+        "osteoporoza"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "Jak zmienia się sylwetka i ustawienie kręgosłupa u osoby starszej?",
+      "back": "• Łopatki opadają, głowa pochyla się, kolana przyginają, plecy stają się okrągłe.\n• Środek ciężkości przesuwa się ku przodowi → gorsza równowaga, chód drobnymi kroczkami.\n• Kręgosłup: nadmierne wygięcie ku tyłowi (kifoza) odcinka piersiowego oraz kompensacyjne wygięcia ku przodowi w odcinku szyjnym i lędźwiowo-krzyżowym.",
+      "high_priority": false,
+      "page": 2,
+      "source": "str. 1–43",
+      "tags": [
+        "sylwetka",
+        "kręgosłup"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "Jakie zmiany zachodzą w układzie nerwowym u osób starszych?",
+      "back": "• Uogólniona utrata neuronów, atrofia i zmniejszenie masy mózgu (zwłaszcza płat czołowy, hipokamp)\n• Zmniejszone przewodzenie wzdłuż aksonów\n• Zmiany zanikowo-zwyrodnieniowe układu pozapiramidowego → choroba Parkinsona\n• Wydłużenie czasu reakcji, zmniejszona szybkość ruchów dowolnych\n• Podwyższenie progu pobudliwości sensorycznej (słabe bodźce nie są odbierane)",
+      "high_priority": false,
+      "page": 2,
+      "source": "str. 1–43",
+      "tags": [
+        "układ nerwowy"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "W jakiej kolejności zanikają kubki smakowe u osób starszych?",
+      "back": "1. Najpierw zanikają kubki wrażliwe na smaki SŁODKIE i SŁONE.\n2. Później na smaki KWAŚNE i GORZKIE.",
+      "high_priority": true,
+      "page": 3,
+      "source": "str. 1–43",
+      "tags": [
+        "zmysły",
+        "smak"
+      ]
+    },
+    {
+      "id": 11,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "Jakie zmiany starcze dotyczą słuchu i wzroku? Co to jest gerontoxon?",
+      "back": "• Słuch: więcej woskowiny, sztywność kosteczek słuchowych, atrofia nerwu VIII (słuchowego) → spadek ostrości słuchu.\n• Wzrok: większe źrenice słabiej reagujące na światło, słabsza akomodacja, sztywnienie i mętnienie soczewki, zawężenie pola widzenia, gorszy odbiór kolorów.\n• Gerontoxon (obwódka starcza): biało-szary pierścień cholesterolu i złogów soli wapnia wokół tęczówki.",
+      "high_priority": false,
+      "page": 3,
+      "source": "str. 1–43",
+      "tags": [
+        "zmysły",
+        "wzrok",
+        "słuch"
+      ]
+    },
+    {
+      "id": 12,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "Jakie zmiany zachodzą w układzie oddechowym w starości?",
+      "back": "• Wiotczenie tkanki płucnej (zanik elementów sprężystych)\n• Mniej, ale większych oskrzelików i pęcherzyków → większa przestrzeń martwa (starcza rozedma płuc)\n• Spadek pojemności życiowej (VC) o ok. 20–30 ml/rok\n• Sztywność i ograniczenie ruchomości klatki piersiowej, osłabienie mięśni oddechowych i przepony",
+      "high_priority": false,
+      "page": 3,
+      "source": "str. 1–43",
+      "tags": [
+        "układ oddechowy"
+      ]
+    },
+    {
+      "id": 13,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "Jakie 2 procesy zachodzą w naczyniach krwionośnych w starości i czym się różnią?",
+      "back": "1. Fizjoskleroza – zanik elementów mięśniowych i rozrost elementów włóknistych w ścianach naczyń.\n2. Miażdżyca – odkładanie się złogów cholesterolu w naczyniach (prowadzi do choroby wieńcowej, zawału serca, udaru mózgu, niedokrwienia kończyn dolnych).",
+      "high_priority": true,
+      "page": 3,
+      "source": "str. 1–43",
+      "tags": [
+        "układ krążenia",
+        "naczynia"
+      ]
+    },
+    {
+      "id": 14,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "Jakie główne zmiany czynnościowe zachodzą w układzie sercowo-naczyniowym seniora?",
+      "back": "• Wydłużenie fazy skurczu serca i spadek pojemności wyrzutowej\n• Spadek elastyczności ścian naczyń → wzrost oporu obwodowego i ciśnienia tętniczego (izolowane nadciśnienie skurczowe)\n• Wolniejszy powrót ciśnienia po wysiłku/stresie (zadyszka powysiłkowa)\n• Zwiotczenie i rozszerzenie żył, osłabienie zastawek → żylaki i ryzyko zespołów zakrzepowo-zatorowych",
+      "high_priority": false,
+      "page": 3,
+      "source": "str. 1–43",
+      "tags": [
+        "układ krążenia"
+      ]
+    },
+    {
+      "id": 15,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "Jakie zmiany zachodzą w układzie pokarmowym i wątrobie u osób starszych?",
+      "back": "• Utrata łaknienia, zanik dziąseł, mniej śliny, mniej sprawny odruch gardłowy\n• Spowolnienie motoryki jelit, skłonność do zaparć\n• Mniejsza powierzchnia wchłaniania w jelicie cienkim i gorszy przepływ krezkowy → zaburzenia wchłaniania\n• Zmniejszenie liczby komórek wątroby → gorsza eliminacja leków i trucizn",
+      "high_priority": false,
+      "page": 3,
+      "source": "str. 1–43",
+      "tags": [
+        "układ pokarmowy",
+        "wątroba"
+      ]
+    },
+    {
+      "id": 16,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "Jakie zmiany zachodzą w nerkach i układzie moczowym u osób starszych?",
+      "back": "• Zmniejszenie masy kory nerek (utrata nefronów), spadek przepływu krwi przez nerki z 1200 do 600 ml/min, spadek filtracji → gorsza eliminacja leków\n• Częstomocz (mniejsza pojemność pęcherza), zaleganie moczu\n• Zwiększone ryzyko nietrzymania moczu (kobiety) i fizjologiczny przerost prostaty (mężczyźni)\n• Zwiększone ryzyko zakażeń układu moczowego (ZUM)",
+      "high_priority": true,
+      "page": 4,
+      "source": "str. 1–43",
+      "tags": [
+        "nerki",
+        "układ moczowy"
+      ]
+    },
+    {
+      "id": 17,
+      "category": "Zmiany fizjologiczne w starości",
+      "front": "Wyjaśnij pojęcia: mądrość starcza, egotyzm starczy, sztywność schematów myślowych, otępienie starcze, niedołęstwo starcze.",
+      "back": "• Mądrość starcza – poczucie nieomylności własnego sądu.\n• Egotyzm starczy – zacieśnienie zainteresowań aż do spraw czysto osobistych.\n• Sztywność schematów myślowych – skostnienie poglądów i niezdolność do zmian.\n• Otępienie starcze – utrata najwyższych funkcji psychicznych.\n• Niedołęstwo starcze – gdy do otępienia dochodzą zmiany neurologiczne.",
+      "high_priority": false,
+      "page": 4,
+      "source": "str. 1–43",
+      "tags": [
+        "psychologia",
+        "definicje"
+      ]
+    },
+    {
+      "id": 18,
+      "category": "Starość a choroba i zespoły geriatryczne",
+      "front": "Co to jest homeostenoza?",
+      "back": "Charakterystyczne dla wieku starszego zawężenie homeostazy (rezerw adaptacyjnych). Sprawia, że zadziałanie dowolnego czynnika chorobotwórczego lub stresowego łatwiej wywołuje chorobę i upośledzenie sprawności funkcjonalnej.",
+      "high_priority": true,
+      "page": 5,
+      "source": "str. 1–43",
+      "tags": [
+        "definicje",
+        "homeostaza"
+      ]
+    },
+    {
+      "id": 19,
+      "category": "Starość a choroba i zespoły geriatryczne",
+      "front": "Czym różnią się schorzenia „Off Aging” od „In Aging”? Podaj przykłady.",
+      "back": "• Schorzenia Off Aging (swoiste, typowe dla starości): upadki, odleżyny, otępienie, osteoporoza, nietrzymanie zwieraczy.\n• Schorzenia In Aging (przebiegające inaczej/odmiennie u osób starszych): choroba niedokrwienna serca, nadciśnienie tętnicze, cukrzyca, ZUM, nadczynność tarczycy.",
+      "high_priority": true,
+      "page": 5,
+      "source": "str. 1–43",
+      "tags": [
+        "klasyfikacja",
+        "choroby"
+      ]
+    },
+    {
+      "id": 20,
+      "category": "Starość a choroba i zespoły geriatryczne",
+      "front": "Wymień 5 typowych cech medycyny geriatrycznej.",
+      "back": "1. Brak typowej symptomatologii i nietypowa symptomatologia (skąpoobjawowy przebieg, maski chorobowe, słaba manifestacja zapalenia).\n2. Wielochorobowość i wielolekowość (spirala chorób i terapii).\n3. Kaskady i cykle objawowe (błędne koła).\n4. Występowanie wielkich zespołów geriatrycznych.\n5. Efekt domina (zaburzenie jednego narządu wywołuje reakcję lawinową → niewydolność wielonarządowa).",
+      "high_priority": true,
+      "page": 5,
+      "source": "str. 1–43",
+      "tags": [
+        "medycyna geriatryczna"
+      ]
+    },
+    {
+      "id": 21,
+      "category": "Starość a choroba i zespoły geriatryczne",
+      "front": "Wymień 7 wielkich problemów (zespołów) geriatrycznych.",
+      "back": "1. Upadki i zaburzenia mobilności\n2. Nietrzymanie moczu i stolca\n3. Upośledzenie wzroku i słuchu\n4. Zaburzenia otępienne\n5. Depresje starcze\n6. Majaczenie\n7. Zespół słabości",
+      "high_priority": true,
+      "page": 6,
+      "source": "str. 1–43",
+      "tags": [
+        "wielkie problemy geriatryczne"
+      ]
+    },
+    {
+      "id": 22,
+      "category": "Starość a choroba i zespoły geriatryczne",
+      "front": "Jak manifestuje się zawał serca u osób starszych (tzw. równoważniki dławicy piersiowej)?",
+      "back": "Rzadziej typowy ból zamostkowy i wysiłkowy (często pieczenie po posiłku, ból pleców/barku). Równoważniki dławicy to:\n• zaburzenia świadomości\n• duszność wysiłkowa\n• zawroty głowy, omdlenia\n• zmęczenie, osłabienie (w czasie lub po posiłku)\n• zaburzenia rytmu serca\n• narastająca niewydolność lewokomorowa (obrzęk płuc)\n• udar mózgowy, nagły zgon",
+      "high_priority": true,
+      "page": 6,
+      "source": "str. 1–43",
+      "tags": [
+        "zawał",
+        "symptomatologia"
+      ]
+    },
+    {
+      "id": 23,
+      "category": "Starość a choroba i zespoły geriatryczne",
+      "front": "Dlaczego ból i gorączka rzadziej są dominującymi objawami choroby u osób starszych?",
+      "back": "Ból rzadziej dominuje z powodu: podwyższenia progu odczuwania bólu, przyjmowania leków p/bólowych, gorszej świadomości, niezgłaszania bólu (otępienie, splątanie) oraz godzenia się z bólem w starości.\nTemperatura rzadziej rośnie jako objaw choroby („im starszy, tym chłodniejszy”).",
+      "high_priority": false,
+      "page": 6,
+      "source": "str. 1–43",
+      "tags": [
+        "ból",
+        "gorączka",
+        "symptomatologia"
+      ]
+    },
+    {
+      "id": 24,
+      "category": "Starość a choroba i zespoły geriatryczne",
+      "front": "Co to jest zespół słabości (frailty syndrome – FS) i jakie są jego główne czynniki ryzyka?",
+      "back": "Definicja: stan narastającego osłabienia i utraty sprawności fizycznej związany z niewydolnością rezerw fizjologicznych wielu narządów i patologicznie przyspieszonymi procesami starzenia.\nCzynniki ryzyka: zaawansowany wiek, zaburzenia widzenia, upośledzenie funkcji poznawczych, obniżony nastrój, słabość kończyn, zaburzenia chodu i równowagi, leki uspokajające, wielochorobowość.",
+      "high_priority": true,
+      "page": 6,
+      "source": "str. 1–43",
+      "tags": [
+        "zespół słabości",
+        "frailty"
+      ]
+    },
+    {
+      "id": 25,
+      "category": "Starość a choroba i zespoły geriatryczne",
+      "front": "Jakie są kryteria rozpoznania zespołu słabości według Fried i wsp. (2001)?",
+      "back": "Wymagane jest spełnienie co najmniej 3 z 5 czynników:\n1. Niezamierzony spadek masy ciała (≥4,5 kg w ciągu 12 mies.).\n2. Osłabienie siły mięśniowej (dynamometr, z uwzględnieniem wieku i BMI).\n3. Wyczerpanie / zmęczenie („wszystko co robię jest wysiłkiem”, skala CES-D).\n4. Spowolnienie chodu (czas przejścia ok. 4,6 m, z uwzględnieniem płci i wzrostu).\n5. Obniżona aktywność fizyczna (skrócona wersja Minnesota Leisure Time Activity Questionnaire).",
+      "high_priority": true,
+      "page": 7,
+      "source": "str. 1–43",
+      "tags": [
+        "zespół słabości",
+        "kryteria Frieda"
+      ]
+    },
+    {
+      "id": 26,
+      "category": "Starość a choroba i zespoły geriatryczne",
+      "front": "Dlaczego cukrzyca u osób starszych jest rozpoznawana późno i jakie są kluczowe dane statystyczne?",
+      "back": "Przyczyny: brak typowych objawów hiperglikemii, objawy niespecyficzne (osłabienie, NTM), współistnienie innych chorób, przypadkowe wykrycie (badania rutynowe, okulista, ginekolog).\nDane:\n• Średni czas od początku choroby do rozpoznania: 9–12 lat.\n• W Polsce wykrytych i leczonych jest ok. 50% przypadków (~1 mln nierozpoznanych).\n• W momencie rozpoznania powikłania występują już u do 50% chorych.",
+      "high_priority": false,
+      "page": 7,
+      "source": "str. 1–43",
+      "tags": [
+        "cukrzyca",
+        "statystyki"
+      ]
+    },
+    {
+      "id": 27,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Czym różni się wielolekowość, ciężka wielolekowość i polipragmazja?",
+      "back": "• Wielolekowość – jednoczesne stosowanie co najmniej 5 leków (dotyczy co 2. seniora; zwiększa ryzyko upadku).\n• Ciężka wielolekowość – co najmniej 10 leków.\n• Polipragmazja – pobieranie przez chorego co najmniej jednego leku, dla którego nie ma wskazań.",
+      "high_priority": true,
+      "page": 4,
+      "source": "str. 1–43",
+      "tags": [
+        "farmakoterapia",
+        "definicje"
+      ]
+    },
+    {
+      "id": 28,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Dlaczego stężenie kreatyniny w surowicy jest zawodne u osób starszych? Podaj wzór Cockrofta-Gaulta i normy klirensu.",
+      "back": "Z powodu spadku beztłuszczowej masy mięśniowej powstaje mniej kreatyniny, więc jej stężenie we krwi nie wzrasta mimo spadku wydolności nerek — trzeba oznaczać klirens kreatyniny.\nWzór Cockrofta-Gaulta:\nCCr (ml/min) = [(140 − wiek) × masa ciała] / (72 × SCr)\nWartość referencyjna: >65 ml/min (norma 80–120 ml/min).",
+      "high_priority": true,
+      "page": 7,
+      "source": "str. 1–43",
+      "tags": [
+        "nerki",
+        "klirens kreatyniny",
+        "wzór"
+      ]
+    },
+    {
+      "id": 29,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Jakie są główne cele farmakoterapii w podeszłym wieku?",
+      "back": "• Przywrócenie i utrzymanie zdrowia (jeśli możliwe)\n• Wydłużenie życia\n• Poprawa / utrzymanie jakości życia\n• Eliminacja / zmniejszenie bólu i cierpienia\n• Poprawa / utrzymanie sprawności czynnościowej\n• Opóźnienie powstania / nasilenia niepełnosprawności\n• Zapobieganie wtórnym powikłaniom",
+      "high_priority": false,
+      "page": 7,
+      "source": "str. 1–43",
+      "tags": [
+        "farmakoterapia"
+      ]
+    },
+    {
+      "id": 30,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Jakie są przyczyny błędów przyjmowania leków (non-compliance) u seniorów?",
+      "back": "• Nieświadome: upośledzenie słuchu (niezrozumienie zaleceń), pamięci (zapomnienie), wzroku (złe odczytanie).\n• Świadome: brak oczekiwanego efektu → samodzielne zwiększanie dawki.",
+      "high_priority": false,
+      "page": 8,
+      "source": "str. 1–43",
+      "tags": [
+        "non-compliance",
+        "farmakoterapia"
+      ]
+    },
+    {
+      "id": 31,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Jakie są główne działania niepożądane NLPZ, kwasu acetylosalicylowego (ASA), diuretyków i leków hipotensyjnych w geriatrii?",
+      "back": "• NLPZ: krwawienia z przewodu pokarmowego, hepato- i nefrotoksyczność, retencja płynów (pogorszenie niewydolności serca i nadciśnienia).\n• ASA: krwawienia z przewodu pokarmowego, niedokrwistość, szum w uszach, zawroty głowy, uszkodzenie wątroby i nerek.\n• Diuretyki: nadmierne odwodnienie, zaburzenia elektrolitowe, upadki.\n• Leki hipotensyjne: spadki ortostatyczne → niedokrwienie mózgu, serca, nerek.",
+      "high_priority": true,
+      "page": 8,
+      "source": "str. 1–43",
+      "tags": [
+        "leki",
+        "działania niepożądane"
+      ]
+    },
+    {
+      "id": 32,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Jakie są główne działania niepożądane leków przeciwdepresyjnych, naparstnicy, neuroleptyków i teofiliny w geriatrii?",
+      "back": "• Przeciwdepresyjne: zaburzenia świadomości, hipotonia ortostatyczna, majaczenie, wydłużenie QT (torsade de pointes).\n• Naparstnica: bradykardia, nudności, wymioty, widzenie na fioletowo/żółto, zaburzenia świadomości i rytmu.\n• Neuroleptyki: późne dyskinezy, objawy pozapiramidowe, hipotonia ortostatyczna, depresja, retencja moczu, zaparcia, hipotermia (zimą).\n• Teofilina: drżenie, pobudzenie OUN, częstoskurcz, kołatania, drgawki, hipertermia, zatrzymanie krążenia.",
+      "high_priority": true,
+      "page": 8,
+      "source": "str. 1–43",
+      "tags": [
+        "leki",
+        "działania niepożądane"
+      ]
+    },
+    {
+      "id": 33,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Jakie są podstawowe zasady bezpiecznej farmakoterapii u osób starszych?",
+      "back": "• Uwzględnić koszty i możliwości realizacji leczenia\n• Oceniać funkcje nerek, wątroby, sprawność fizyczną, umysłową i sytuację socjalną przed i w trakcie leczenia\n• Nie przedłużać terapii bez uzasadnienia; rozważyć leczenie bez leków\n• Dobrać łatwą postać (płyn, zawiesina, czopek, plastry przy dysfagii)\n• Najprostszy schemat (1–2×/dobę) + pisemna instrukcja („przejrzyste instruowanie”)\n• Unikać leczenia działań niepożądanych kolejnymi lekami (błędne koło)",
+      "high_priority": false,
+      "page": 8,
+      "source": "str. 1–43",
+      "tags": [
+        "farmakoterapia",
+        "zasady"
+      ]
+    },
+    {
+      "id": 34,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Na czym polega udział pielęgniarki w farmakoterapii seniora?",
+      "back": "3 główne filary:\n1. Edukacja pacjenta w zakresie dawkowania.\n2. Monitorowanie i ocena właściwego dawkowania/dozowania (czy bierze dobre dawki, czy nie zmienia sam, czy umie połknąć, czym popija, czy nie rozgryza tabletek do połykania, jak odmierza krople, czy dobrze aplikuje wziewne/czopki, daty ważności).\n3. Monitorowanie działań ubocznych i niepożądanych.",
+      "high_priority": false,
+      "page": 8,
+      "source": "str. 1–43",
+      "tags": [
+        "pielęgniarstwo",
+        "farmakoterapia"
+      ]
+    },
+    {
+      "id": 35,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Na czym polega nadużywanie leków u seniorów i co to jest „turystyka ZOZ-owa”?",
+      "back": "Seniorzy nadużywają leków w celach utylitarnych (np. na bezsenność – benzodiazepiny, przeciwbólowych – opioidy, oraz leków OTC). Ryzyko działań niepożądanych jest wyższe (wolniejszy metabolizm, mniej wody i mięśni, więcej tkanki tłuszczowej).\n„Turystyka ZOZ-owa” to chodzenie po kilku przychodniach tygodniowo, aby wyłudzić kolejne recepty na uzależniające preparaty.",
+      "high_priority": false,
+      "page": 9,
+      "source": "str. 1–43",
+      "tags": [
+        "uzależnienia",
+        "benzodiazepiny"
+      ]
+    },
+    {
+      "id": 36,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Co to jest Geriatryczny Zespół Jatrogenny (GZJ) i jakie ma 2 główne rodzaje?",
+      "back": "GZJ to dolegliwość, upośledzenie funkcji, nowa nabyta choroba lub nieprawidłowe parametry biochemiczne powstałe u osoby starszej wskutek niewłaściwego leczenia lub opieki medycznej.\nRodzaje:\n1. Jatrogenia lekowa – zbyt duże dawki (toksyczność) i interakcje w leczeniu wielolekowym.\n2. Jatrogenia instytucjonalna – związana z pobytem w ośrodku opiekuńczym/leczniczym, unieruchomieniem i zależnością od opiekuna.",
+      "high_priority": true,
+      "page": 9,
+      "source": "str. 1–43",
+      "tags": [
+        "GZJ",
+        "jatrogenia"
+      ]
+    },
+    {
+      "id": 37,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Jakie interakcje z lekami powodują dziurawiec, żeń-szeń i miłorząb (przyczyna jatrogenii lekowej)?",
+      "back": "• Dziurawiec – silnie hamuje działanie leków nasercowych i antydepresyjnych.\n• Żeń-szeń – hamuje działanie leków odwadniających (diuretyków).\n• Miłorząb – nasila działanie leków przeciwzakrzepowych i zwiększa ryzyko krwawień.",
+      "high_priority": true,
+      "page": 9,
+      "source": "str. 1–43",
+      "tags": [
+        "zioła",
+        "interakcje",
+        "jatrogenia"
+      ]
+    },
+    {
+      "id": 38,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Jakie są główne objawy jatrogenii lekowej, w szczególności po lekach przeciwcukrzycowych?",
+      "back": "• Pogorszenie sprawności psychicznej (senność, majaczenie, depresja, pseudootępienie, parkinsonizm polekowy)\n• Bóle głowy, spadki ciśnienia z upadkami, zaburzenia rytmu (wahania elektrolitów)\n• Krwawienia z przewodu pokarmowego, utrata łaknienia i chudnięcie\n• WAŻNE! Niedocukrzenie po lekach przeciwcukrzycowych: zmiany w zachowaniu (ostre psychozy), a nocne niedocukrzenia we śnie odpowiadają za powolny proces otępienny!",
+      "high_priority": true,
+      "page": 10,
+      "source": "str. 1–43",
+      "tags": [
+        "jatrogenia",
+        "hipoglikemia"
+      ]
+    },
+    {
+      "id": 39,
+      "category": "Farmakoterapia i zespół jatrogenny",
+      "front": "Jakie są przyczyny jatrogenii instytucjonalnej?",
+      "back": "• Przyjęcie z innego szpitala lub ośrodka opieki długoterminowej\n• Pobieżne badanie lekarskie lub jego brak w dniu przyjęcia i w trakcie pobytu\n• Zaawansowany wiek\n• Duża ilość przyjmowanych leków\n• Długi czas pobytu poza domem u osoby z utrudnioną adaptacją do nowych warunków",
+      "high_priority": false,
+      "page": 10,
+      "source": "str. 1–43",
+      "tags": [
+        "jatrogenia"
+      ]
+    },
+    {
+      "id": 40,
+      "category": "Kompleksowa Ocena Geriatryczna (KOG / COG)",
+      "front": "Co to jest Kompleksowa / Całościowa Ocena Geriatryczna (KOG / COG / CGA), jakie 4 dziedziny obejmuje i kto tworzy trzon zespołu?",
+      "back": "Interdyscyplinarny, wielowymiarowy proces diagnostyczny określający możliwości i ograniczenia seniora w sferze funkcjonalnej, medycznej i psychospołecznej w celu stworzenia kompleksowego planu opieki i terapii.\n4 dziedziny:\n1. Ocena stanu czynnościowego\n2. Ocena stanu zdrowia fizycznego\n3. Ocena stanu zdrowia psychicznego (intelekt + emocje)\n4. Ocena socjalno-środowiskowa\nTrzon zespołu KOG: lekarz, pielęgniarka, pracownik socjalny.",
+      "high_priority": true,
+      "page": 10,
+      "source": "str. 1–43",
+      "tags": [
+        "KOG",
+        "COG",
+        "definicje"
+      ]
+    },
+    {
+      "id": 41,
+      "category": "Kompleksowa Ocena Geriatryczna (KOG / COG)",
+      "front": "Jakie skale służą do oceny stanu czynnościowego (ADL) osoby starszej?",
+      "back": "• PADL (podstawowe czynności samoobsługowe) – Skala Katza\n• IADL (instrumentalne czynności niezbędne do niezależnego bytowania) – Skala Lawtona\n• Skala Barthel\n• Skala Samoobsługi (PSMS)\n• Skala Aktywności Mieszkańca DPS",
+      "high_priority": true,
+      "page": 11,
+      "source": "str. 1–43",
+      "tags": [
+        "skale",
+        "ADL",
+        "KOG"
+      ]
+    },
+    {
+      "id": 42,
+      "category": "Kompleksowa Ocena Geriatryczna (KOG / COG)",
+      "front": "Jakie skale służą do oceny stanu fizycznego w KOG?",
+      "back": "1. Skala Tinetti – ocena równowagi i chodu (ryzyko upadków)\n2. Skala Norton – ryzyko odleżyn\n3. Skala MNA – ocena stanu odżywienia",
+      "high_priority": true,
+      "page": 11,
+      "source": "str. 1–43",
+      "tags": [
+        "skale",
+        "KOG"
+      ]
+    },
+    {
+      "id": 43,
+      "category": "Kompleksowa Ocena Geriatryczna (KOG / COG)",
+      "front": "Jakie skale służą do oceny sprawności intelektualnej, stanu emocjonalnego i funkcjonowania społecznego w KOG?",
+      "back": "• Sprawność intelektualna: SPMSQ, AMTS (Hodkinsona), MMSE (Folsteina), Test Rysowania Zegara.\n• Stan emocjonalny (depresja): Geriatryczna Skala Oceny Depresji (GDS), Skala Depresji Becka, Skala Depresji Hamiltona.\n• Funkcjonowanie społeczne: Skala wg Lubben, Skala Pomiaru Wsparcia Społecznego (Zarzycka, 1999).",
+      "high_priority": true,
+      "page": 11,
+      "source": "str. 1–43",
+      "tags": [
+        "skale",
+        "KOG"
+      ]
+    },
+    {
+      "id": 44,
+      "category": "Kompleksowa Ocena Geriatryczna (KOG / COG)",
+      "front": "Jakie inne istotne elementy (poza skalami) wchodzą w skład KOG?",
+      "back": "• Próba picia wody (utrzymanie naczynia, zaburzenia połykania)\n• Ocena skóry i błon śluzowych (odleżyny, infekcje, sińce → upadki, skaza krwotoczna, przemoc)\n• Ocena stóp (paznokcie, otarcia, modzele, obuwie → ocena samodzielności)\n• Próba ortostatyczna (hipotonia ortostatyczna i poposiłkowa)",
+      "high_priority": false,
+      "page": 11,
+      "source": "str. 1–43",
+      "tags": [
+        "KOG",
+        "badanie"
+      ]
+    },
+    {
+      "id": 45,
+      "category": "Kompleksowa Ocena Geriatryczna (KOG / COG)",
+      "front": "Czym jest EASY-Care Standard 2010 i jakie obszary obejmuje?",
+      "back": "Narzędzie skryningowe (Wielka Brytania, osoby >75 r.ż.) służące wyselekcjonowaniu pacjentów z grup ryzyka wymagających interwencji lekarza POZ.\n7 obszarów: 1) widzenie, słuch i komunikacja, 2) dbanie o samego siebie, 3) radzenie sobie w środowisku, 4) bezpieczeństwo, 5) miejsce zamieszkania i finanse, 6) stan zdrowia (używki, ćwiczenia, RR), 7) zdrowie psychiczne i samopoczucie.",
+      "high_priority": false,
+      "page": 11,
+      "source": "str. 1–43",
+      "tags": [
+        "EASY-Care",
+        "KOG"
+      ]
+    },
+    {
+      "id": 46,
+      "category": "Kompleksowa Ocena Geriatryczna (KOG / COG)",
+      "front": "Jakie jest 7 głównych korzyści z przeprowadzania COG?",
+      "back": "1. Większa trafność diagnostyczna\n2. Bardziej racjonalna farmakoterapia\n3. Poprawa sprawności umysłowej\n4. Poprawa czynnościowa\n5. Zmniejszenie potrzeby hospitalizacji i rehospitalizacji\n6. Zmniejszenie częstości przeniesienia do DPS\n7. Większa satysfakcja chorego ze sprawowanej opieki",
+      "high_priority": false,
+      "page": 12,
+      "source": "str. 1–43",
+      "tags": [
+        "COG",
+        "korzyści"
+      ]
+    },
+    {
+      "id": 47,
+      "category": "Depresja w wieku podeszłym",
+      "front": "Jakie są 3 objawy podstawowe depresji według ICD-10 i jak długo muszą trwać?",
+      "back": "Konieczne jest stwierdzenie przynajmniej 2 z 3 objawów przez okres ≥2 tygodni:\n1. Obniżenie nastroju przez większość dnia przez co najmniej 2 kolejne tygodnie.\n2. Utrata zainteresowań i zdolności odczuwania przyjemności (ANHEDONIA).\n3. Utrata energii, męczliwość, apatia (spowolnienie ruchowe).",
+      "high_priority": true,
+      "page": 13,
+      "source": "str. 1–43",
+      "tags": [
+        "depresja",
+        "ICD-10"
+      ]
+    },
+    {
+      "id": 48,
+      "category": "Depresja w wieku podeszłym",
+      "front": "Jak klasyfikuje się nasilenie depresji (łagodna, umiarkowana, ciężka) według liczby objawów?",
+      "back": "• Łagodna depresja: 2 podstawowe + 2 dodatkowe\n• Umiarkowana depresja: 2 podstawowe + 4 dodatkowe\n• Ciężka depresja: 3 podstawowe + 4 dodatkowe\n(Objawy dodatkowe: zaburzenia snu – budzenie ≥2 h wcześniej, myśli samobójcze, spadek koncentracji, poczucie winy, niska samoocena, pobudzenie/zahamowanie psychoruchowe, zmiana łaknienia).",
+      "high_priority": true,
+      "page": 13,
+      "source": "str. 1–43",
+      "tags": [
+        "depresja",
+        "ICD-10",
+        "klasyfikacja"
+      ]
+    },
+    {
+      "id": 49,
+      "category": "Depresja w wieku podeszłym",
+      "front": "Jakie są główne przyczyny depresji u osób starszych oraz czynniki ochronne?",
+      "back": "Przyczyny: choroby somatyczne (niedobór wit. B12, tarczyca, płuca, cukrzyca), choroby OUN (Parkinson, Alzheimer, udar), leki (L-dopa, benzodiazepiny, neuroleptyki), postawa wobec starości, straty życiowe i izolacja społeczna.\nCzynniki ochronne: poprawa deficytów somatycznych i sprawności, dobre odżywianie, wsparcie społeczne, akceptacja pomocy, satysfakcjonujący związek, wiara, sprawność umysłowa.",
+      "high_priority": false,
+      "page": 13,
+      "source": "str. 1–43",
+      "tags": [
+        "depresja",
+        "przyczyny"
+      ]
+    },
+    {
+      "id": 50,
+      "category": "Depresja w wieku podeszłym",
+      "front": "Czym jest depresja maskowana (poronna, subdepresja)?",
+      "back": "Zaburzenie, w którym depresja przebiega „bez depresji” (bez jawnego przygnębienia i apatii), a dominują skargi somatyczne bez uchwytnej przyczyny — zwłaszcza bezsenność, dolegliwości bólowe i lęk. Jest powodem późnego rozpoznania depresji.",
+      "high_priority": true,
+      "page": 14,
+      "source": "str. 1–43",
+      "tags": [
+        "depresja maskowana"
+      ]
+    },
+    {
+      "id": 51,
+      "category": "Depresja w wieku podeszłym",
+      "front": "Czym różni się ból w depresji maskowanej od bólu somatycznego?",
+      "back": "Ból w depresji maskowanej:\n• Zwykle jednopunktowy, bez promieniowania\n• Przebieg stały, długotrwały, cykliczny\n• Brak lub chwilowa, niewielka poprawa po lekach p/bólowych\n\nBól somatyczny:\n• Na większym obszarze, zwykle z określonym promieniowaniem\n• Przebieg falisty, okresowo zwalniający, zależny od choroby\n• Raczej dobra odpowiedź na leki p/bólowe",
+      "high_priority": true,
+      "page": 14,
+      "source": "str. 1–43",
+      "tags": [
+        "depresja maskowana",
+        "ból",
+        "różnicowanie"
+      ]
+    },
+    {
+      "id": 52,
+      "category": "Depresja w wieku podeszłym",
+      "front": "Jak wygląda i zachowuje się pacjent z depresją oraz jak zbierać z nim wywiad?",
+      "back": "Wygląd/zachowanie: unika kontaktu wzrokowego, pochylona głowa i plecy, pionowa zmarszczka między brwiami, kąciki ust w dół, rzadsze mruganie, spowolnienie (przy lęku – niepokój), cicha i powolna mowa z przerwami.\nWywiad: kontakt wzrokowy, najpierw pytania otwarte, potem zamknięte, bezpośrednie pytania o objawy fizyczne i emocjonalne, empatia, nieczytać notatek przy pacjencie, wyłapywać sygnały zagrożenia samobójczego.",
+      "high_priority": false,
+      "page": 14,
+      "source": "str. 1–43",
+      "tags": [
+        "depresja",
+        "wywiad"
+      ]
+    },
+    {
+      "id": 53,
+      "category": "Choroba Parkinsona",
+      "front": "Jaka jest patogeneza choroby Parkinsona (drżączki poraźnej)?",
+      "back": "Zwyrodnienie neuronów istoty czarnej wytwarzających dopaminę → dopamina nie jest przekazywana do ciała prążkowanego w kresomózgowiu. Zniszczenie >80% neuronów istoty czarnej powoduje utratę kontroli nad płynnymi ruchami zależnymi od woli.",
+      "high_priority": true,
+      "page": 15,
+      "source": "str. 1–43",
+      "tags": [
+        "Parkinson",
+        "patogeneza"
+      ]
+    },
+    {
+      "id": 54,
+      "category": "Choroba Parkinsona",
+      "front": "Jakie są cechy charakterystyczne drżenia w chorobie Parkinsona?",
+      "back": "• Drżenie spoczynkowe (widoczne, gdy ręce są podparte), przypominające „kręcenie pigułek” lub „liczenie pieniędzy”.\n• Początkowo jednostronne.\n• Ustępuje podczas snu i wykonywania ruchów czynnych.\n• Nasila się pod wpływem emocji, stresu, zdenerwowania i zmęczenia.",
+      "high_priority": true,
+      "page": 15,
+      "source": "str. 1–43",
+      "tags": [
+        "Parkinson",
+        "objawy"
+      ]
+    },
+    {
+      "id": 55,
+      "category": "Choroba Parkinsona",
+      "front": "Wyjaśnij objawy sztywności mięśniowej w chorobie Parkinsona: „rura ołowiana”, „koło zębate”, „rzekoma poduszka”.",
+      "back": "• Sztywność woskowata – stały, plastyczny opór podczas ruchów biernych.\n• Objaw „rury ołowianej” – opór napotykany na początku i końcu zginania/prostowania kończyny.\n• Objaw „koła zębatego” – gdy sztywności towarzyszy drżenie i ruch bierny odbywa się skokowo.\n• Objaw „rzekomej poduszki” – sztywność karku sprawia, że leżąc w łóżku chory utrzymuje głowę uniesioną sztywno nad poduszką.",
+      "high_priority": true,
+      "page": 15,
+      "source": "str. 1–43",
+      "tags": [
+        "Parkinson",
+        "objawy"
+      ]
+    },
+    {
+      "id": 56,
+      "category": "Choroba Parkinsona",
+      "front": "Czym różni się akinezja, bradykinezja i hipokinezja w chorobie Parkinsona?",
+      "back": "• Prawdziwa akinezja – niemożność lub duże trudności z zainicjowaniem ruchu albo nagłe jego zahamowanie w trakcie wykonywania.\n• Bradykinezja – wolniejsze wykonywanie ruchu w porównaniu do normy.\n• Hipokinezja – proste ruchy nie dochodzą do celu i wymagają powtarzania.",
+      "high_priority": true,
+      "page": 15,
+      "source": "str. 1–43",
+      "tags": [
+        "Parkinson",
+        "objawy"
+      ]
+    },
+    {
+      "id": 57,
+      "category": "Choroba Parkinsona",
+      "front": "Jakie są zasady przyjmowania lewodopy w kontekście odżywiania?",
+      "back": "• Założenie: ograniczenie białka w pożywieniu (białko utrudnia wchłanianie).\n• Przyjmować na czczo 30 minut przed posiłkiem (lub kilka godzin po posiłku) dla maksymalnego wchłaniania.\n• Jeśli na początku terapii występują nudności – podawać razem z posiłkiem niskobiałkowym.\n• Powikłania: nudności, wymioty, zaparcia, hipotonia ortostatyczna.",
+      "high_priority": true,
+      "page": 16,
+      "source": "str. 1–43",
+      "tags": [
+        "Parkinson",
+        "lewodopa",
+        "dieta"
+      ]
+    },
+    {
+      "id": 58,
+      "category": "Choroba Parkinsona",
+      "front": "Jakie są zasady reedukacji chodu i bezpieczeństwa w higienie osobistej w chorobie Parkinsona?",
+      "back": "• Reedukacja chodu: tor przeszkód, przesadne unoszenie stóp, dłuższe kroki, odpowiednia odległość między stopami, angażowanie kończyn górnych, Nordic Walking.\n• Higiena/bezpieczeństwo: nie chwytać się wieszaka na ręczniki, prysznic na siedząco (nie stawać w wannie), gumowe maty, szlafrok zamiast wycierania się, elektryczna szczoteczka do zębów.\n• Opieka: nadopiekuńczość jest gorsza niż niewielki niedobór pomocy.",
+      "high_priority": false,
+      "page": 16,
+      "source": "str. 1–43",
+      "tags": [
+        "Parkinson",
+        "edukacja",
+        "rehabilitacja"
+      ]
+    },
+    {
+      "id": 59,
+      "category": "Choroba Parkinsona",
+      "front": "Czym grozi nagłe odstawienie lub drastyczne zmniejszenie dawki leków w chorobie Parkinsona?",
+      "back": "Grozi rozwinięciem zagrażającego życiu „złośliwego zespołu jak-poneuroleptycznego”.\nObjawy: wysoka gorączka, zaburzenia świadomości, wzrost napięcia mięśniowego, drgawki, tachykardia, wahania ciśnienia tętniczego, zawał serca, niewydolność nerek.",
+      "high_priority": true,
+      "page": 16,
+      "source": "str. 1–43",
+      "tags": [
+        "Parkinson",
+        "stany nagłe",
+        "leki"
+      ]
+    },
+    {
+      "id": 60,
+      "category": "Otępienie i choroba Alzheimera",
+      "front": "Co to jest otępienie (demencja), jaki jest wymagany czas trwania objawów i co ze świadomością?",
+      "back": "Przewlekły/postępujący zespół objawów spowodowany chorobą mózgu, z zaburzeniem funkcji poznawczych (pamięć, myślenie, orientacja, rozumienie, liczenie, uczenie się, język, ocenianie), prowadzący do upośledzenia życia codziennego (nie wynikającego z inwalidztwa fizycznego).\n• Objawy muszą trwać co najmniej 6 miesięcy.\n• ŚWIADOMOŚĆ NIE JEST ZABURZONA!",
+      "high_priority": true,
+      "page": 17,
+      "source": "str. 1–43",
+      "tags": [
+        "otępienie",
+        "definicje"
+      ]
+    },
+    {
+      "id": 61,
+      "category": "Otępienie i choroba Alzheimera",
+      "front": "Jak odróżnić zwykłe zapominanie od utraty pamięci w otępieniu i jakie są inne objawy otępienia?",
+      "back": "• Zwykłe zapominanie: zapomina tytuł filmu. Otępienie: zapomina cały kontekst (że w ogóle był w kinie), adres, datę urodzenia, nie poznaje siebie w lustrze.\n• Inne objawy: problemy z nazywaniem przedmiotów i ich przeznaczeniem, trudności w ADL, ubogi język, utrata orientacji w miejscu/czasie i oceny otoczenia (np. zimowe ubranie latem), gubienie rzeczy, chwiejność emocjonalna, podejrzliwość, utrata inicjatywy.",
+      "high_priority": false,
+      "page": 17,
+      "source": "str. 1–43",
+      "tags": [
+        "otępienie",
+        "objawy"
+      ]
+    },
+    {
+      "id": 62,
+      "category": "Otępienie i choroba Alzheimera",
+      "front": "Wymień 4 główne rodzaje otępienia i kluczowe cechy otępienia naczyniowego (VaD).",
+      "back": "4 rodzaje: 1) Choroba Alzheimera, 2) Otępienie naczyniowe (VaD), 3) Otępienie z ciałami Lewy'ego, 4) Otępienie czołowo-skroniowe (choroba Picka).\n• Otępienie naczyniowe (VaD): wywołane miażdżycą; w przeciwieństwie do Alzheimera ma uchwytny początek (np. nagle po udarze zaburzenia mowy, niedowład) i SKOKOWY przebieg.",
+      "high_priority": true,
+      "page": 18,
+      "source": "str. 1–43",
+      "tags": [
+        "otępienie",
+        "VaD",
+        "klasyfikacja"
+      ]
+    },
+    {
+      "id": 63,
+      "category": "Otępienie i choroba Alzheimera",
+      "front": "Jakie są charakterystyczne cechy otępienia z ciałami Lewy'ego?",
+      "back": "• Okresowe zaburzenia świadomości\n• Omamy wzrokowe i słuchowe, urojenia\n• Częste upadki chorego\n• Objawy pozapiramidowe i/lub nadwrażliwość na neuroleptyki\n• Szybki postęp choroby",
+      "high_priority": true,
+      "page": 18,
+      "source": "str. 1–43",
+      "tags": [
+        "otępienie",
+        "ciała Lewy'ego"
+      ]
+    },
+    {
+      "id": 64,
+      "category": "Otępienie i choroba Alzheimera",
+      "front": "Jakie są charakterystyczne cechy otępienia czołowo-skroniowego (choroby Picka)?",
+      "back": "• Należy do taupatii (obecność białka tau w płynie mózgowym).\n• Podstępny początek i powolny przebieg.\n• Zaburzenia osobowości i zachowania (brak krytycyzmu, chorobliwe zbieractwo, utrata dbałości o wygląd, grubiaństwo, zachowania seksualne, nadmierna aktywność oralna).\n• Zaburzenia mowy prowadzące do mutyzmu.\n• Wcześnie występujące zaburzenia zwieraczy.",
+      "high_priority": true,
+      "page": 18,
+      "source": "str. 1–43",
+      "tags": [
+        "otępienie",
+        "choroba Picka",
+        "taupatia"
+      ]
+    },
+    {
+      "id": 65,
+      "category": "Otępienie i choroba Alzheimera",
+      "front": "Co jest istotą choroby Alzheimera i jakie są jej główne czynniki ryzyka?",
+      "back": "Istota: zanik kory mózgowej i struktur hipokampa, zwłaszcza okolic czołowych (otępienie pierwotnie zwyrodnieniowe mózgu).\nCzynniki ryzyka:\n• gen ApoE 4 („gen podatności” – najważniejszy czynnik biologiczny, wzrost ryzyka 8×)\n• wiek, płeć (4× częściej kobiety)\n• krótki okres edukacji, zawód bez aktywności umysłowej\n• otępienia w rodzinie, urazy głowy, zawał serca, wiek matki >40 r.ż. w chwili porodu",
+      "high_priority": true,
+      "page": 18,
+      "source": "str. 1–43",
+      "tags": [
+        "Alzheimer",
+        "czynniki ryzyka"
+      ]
+    },
+    {
+      "id": 66,
+      "category": "Otępienie i choroba Alzheimera",
+      "front": "Jakie są 4 zasady zbierania wywiadu w rozpoznawaniu otępienia?",
+      "back": "1. Informacje od opiekuna są równie ważne jak badanie chorego; wywiad od opiekuna zbierać podczas nieobecności chorego.\n2. Dokładny wywiad chorobowy u krewnych I stopnia.\n3. Dokładna analiza WSZYSTKICH przyjmowanych leków (internistycznych, psychotropowych, nasennych, dermatologicznych) — często daje podstawę do wykluczenia otępienia!\n4. Pytać opiekuna o dynamikę/przebieg otępienia (niezbędne do diagnozy różnicowej).",
+      "high_priority": true,
+      "page": 19,
+      "source": "str. 1–43",
+      "tags": [
+        "otępienie",
+        "diagnostyka"
+      ]
+    },
+    {
+      "id": 67,
+      "category": "Otępienie i choroba Alzheimera",
+      "front": "Zdefiniuj pojęcia: afazja, apraksja, agnozja.",
+      "back": "• Afazja – zaburzenia mowy, jej artykulacji i rozumienia.\n• Apraksja – niemożność celowego wykonywania złożonych ruchów.\n• Agnozja – zaburzenie rozpoznawania i identyfikowania przedmiotów i zjawisk.",
+      "high_priority": true,
+      "page": 19,
+      "source": "str. 1–43",
+      "tags": [
+        "Alzheimer",
+        "definicje"
+      ]
+    },
+    {
+      "id": 68,
+      "category": "Otępienie i choroba Alzheimera",
+      "front": "Jaki jest główny cel opieki nad pacjentem z chorobą Alzheimera i na czym polega terapia reminiscencyjna?",
+      "back": "Cele: jak najdłuższe pozostawienie chorego w środowisku domowym (zapobieganie instytucjonalizacji), zachowanie niezależności, poprawa jakości życia i jak najdłuższe utrzymanie kontaktu.\nTerapia reminiscencyjna: wywoływanie wspomnień przez oglądanie fotografii, słuchanie muzyki, wspominanie zdarzeń z życia i otaczanie przedmiotami budzącymi wspomnienia.",
+      "high_priority": false,
+      "page": 20,
+      "source": "str. 1–43",
+      "tags": [
+        "Alzheimer",
+        "opieka",
+        "terapia"
+      ]
+    },
+    {
+      "id": 69,
+      "category": "Otępienie i choroba Alzheimera",
+      "front": "Jakie są kluczowe zasady komunikacji z chorym na chorobę Alzheimera?",
+      "back": "• Podchodzić z przodu (twarzą w twarz), kontakt wzrokowy i dotykowy, eliminować hałas (TV/radio), nie robić innych czynności w trakcie.\n• Zwracać się po imieniu, nazywać osoby, przedmioty i podawać czas/datę, stosować napisy na drzwiach.\n• Krótkie wypowiedzi; pytania zamknięte „tak/nie” (NIE dawać wyboru); wskazówki po jednej czynności.\n• Wzmacniać słowa gestami, nie spierać się, nie zawstydzać („przecież mówiłam”), cierpliwie powtarzać, doceniać wysiłek chorego.",
+      "high_priority": false,
+      "page": 21,
+      "source": "str. 1–43",
+      "tags": [
+        "Alzheimer",
+        "komunikacja"
+      ]
+    },
+    {
+      "id": 70,
+      "category": "Zaburzenia świadomości (majaczenie / delirium)",
+      "front": "Czym charakteryzuje się majaczenie (delirium) w odróżnieniu od otępienia i jaką skalą się je rozpoznaje?",
+      "back": "• Jest to STAN PRZEJŚCIOWY o podłożu organicznym i GWAŁTOWNYM przebiegu (trwa kilka godzin do kilku tygodni), ze zmiennymi zaburzeniami świadomości, intelektu, uwagi, snu/czuwania, lękiem, omamami i „skubaniem pościeli”.\n• Rozpoznanie: SKALA CAM.",
+      "high_priority": true,
+      "page": 23,
+      "source": "str. 1–43",
+      "tags": [
+        "delirium",
+        "majaczenie",
+        "skala CAM"
+      ]
+    },
+    {
+      "id": 71,
+      "category": "Zaburzenia świadomości (majaczenie / delirium)",
+      "front": "Jakie są ilościowe zaburzenia świadomości (zaburzenia przytomności)?",
+      "back": "1. Patologiczna senność – silna potrzeba snu niezależnie od rytmu dobowego, spowolnienie.\n2. Przymglenie świadomości – nieostre spostrzeganie, spowolnienie myślenia, rozumienie tylko prostych poleceń, kontakt wymaga silniejszych bodźców.\n3. Półśpiączka (sen głęboki) – reakcja tylko na silne bodźce (bólowe).\n4. Śpiączka – całkowita utrata przytomności, brak/słaba reakcja na najsilniejsze bodźce, zniesienie odruchów (rzęskowego, spojówkowego, kaszlowego), bezwład.",
+      "high_priority": true,
+      "page": 23,
+      "source": "str. 1–43",
+      "tags": [
+        "zaburzenia świadomości",
+        "ilościowe"
+      ]
+    },
+    {
+      "id": 72,
+      "category": "Zaburzenia świadomości (majaczenie / delirium)",
+      "front": "Jakie są jakościowe zaburzenia świadomości?",
+      "back": "1. Przymglenie proste – obniżenie sprawności intelektualnej, zaburzona spostrzegawczość, utrudniony kontakt słowny, drażliwość, spadek aktywności.\n2. Zamroczenie (zespół pomroczny) – trwa krótko, agresja, niezrozumiała mowa, nagły początek i zakończenie fizjologicznym snem.\n3. Splątanie (zespół splątaniowy) – utrata kontaktu z otoczeniem, dezorientacja, lęk, omamy i urojenia, zupełna niepamięć po ustąpieniu objawów.",
+      "high_priority": true,
+      "page": 23,
+      "source": "str. 1–43",
+      "tags": [
+        "zaburzenia świadomości",
+        "jakościowe"
+      ]
+    },
+    {
+      "id": 73,
+      "category": "Zaburzenia świadomości (majaczenie / delirium)",
+      "front": "Czym różnią się iluzje, omamy i urojenia w majaczeniu?",
+      "back": "• Iluzje – błędna interpretacja realnych spostrzeżeń.\n• Omamy – fałszywe spostrzeżenia (bez realnego bodźca, np. wzrokowe).\n• Urojenia – fałszywe sądy, niepodlegające korekcji mimo dowodów (np. prześladowcze).",
+      "high_priority": true,
+      "page": 23,
+      "source": "str. 1–43",
+      "tags": [
+        "majaczenie",
+        "definicje"
+      ]
+    },
+    {
+      "id": 74,
+      "category": "Zaburzenia świadomości (majaczenie / delirium)",
+      "front": "Co jest krokiem nr 1 w postępowaniu w zaburzeniach świadomości i jakie są pozostałe zasady?",
+      "back": "1. USTALENIE PRZYCZYNY zaburzeń świadomości (priorytet!).\n2. Stały nadzór.\n3. Zdobycie zaufania, opanowanie lęku, tworzenie atmosfery bezpieczeństwa.\n4. Utrzymywanie kontaktu niewerbalnego.\n5. Nawodnienie i odżywianie chorego, edukacja rodziny, wsparcie psychosocjalne.",
+      "high_priority": true,
+      "page": 23,
+      "source": "str. 1–43",
+      "tags": [
+        "majaczenie",
+        "postępowanie"
+      ]
+    },
+    {
+      "id": 75,
+      "category": "Zaburzenia świadomości (majaczenie / delirium)",
+      "front": "Jak można ograniczać czynniki ryzyka majaczenia (7 zasad)?",
+      "back": "1. Unikać zmian miejsca pobytu i zmian personelu.\n2. Monitorować ryzyko hipoksji i reagować.\n3. Zalecać odwiedziny bliskich (stymulacja poznawcza, informowanie o miejscu i dacie).\n4. Leczyć istniejące zakażenia i unikać nowych (np. niepotrzebnego cewnikowania).\n5. Oceniać i leczyć ból.\n6. Przegląd leków – wyeliminować zwiększające ryzyko majaczenia.\n7. Optymalizować dietę i ocenić stan narządu żucia (protezy).",
+      "high_priority": false,
+      "page": 24,
+      "source": "str. 1–43",
+      "tags": [
+        "majaczenie",
+        "profilaktyka"
+      ]
+    },
+    {
+      "id": 76,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Jak dzielimy urazy czaszkowo-mózgowe ze względu na przebieg (czas utraty przytomności)?",
+      "back": "• Lekkie (większość) – utrata przytomności do 20 min; możliwe zaburzenia psychiczne/poznawcze, bóle i zawroty głowy, nudności; wymagają obserwacji i diagnostyki.\n• Średnio ciężkie – utrata przytomności od 1 do 24 godzin.\n• Ciężkie (ok. 10% urazów) – śpiączka >24 godz., duże deficyty (uszkodzenie pnia mózgu), długotrwała hospitalizacja i rehabilitacja, częsta przyczyna zgonów.",
+      "high_priority": true,
+      "page": 26,
+      "source": "str. 1–43",
+      "tags": [
+        "urazy głowy",
+        "klasyfikacja"
+      ]
+    },
+    {
+      "id": 77,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Co to jest wstrząśnienie mózgu (commotio cerebri) i jakie daje objawy?",
+      "back": "Rozlane, przemijające uszkodzenie włókien istoty białej (aksonów) o charakterze zaburzeń czynnościowych BEZ zmian anatomopatologicznych.\nObjawy: utrata przytomności, niepamięć wsteczna, dezorientacja, zaburzenia wegetatywne (wahania RR, bradykardia, nudności, wymioty), bóle głowy (zaburzenia naczynioruchowe).",
+      "high_priority": true,
+      "page": 29,
+      "source": "str. 1–43",
+      "tags": [
+        "urazy głowy",
+        "wstrząśnienie mózgu"
+      ]
+    },
+    {
+      "id": 78,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Jakie są 3 stopnie ciężkości wstrząśnienia mózgu?",
+      "back": "• I stopień (lekkie) – utrata przytomności do 15 min, niepamięć po urazie do 1 godz.\n• II stopień (średnie) – utrata przytomności do 1 godz., niepamięć pourazowa <24 godz.\n• III stopień (ciężkie) – utrata przytomności do 6 godz., niepamięć pourazowa >24 godz.",
+      "high_priority": true,
+      "page": 30,
+      "source": "str. 1–43",
+      "tags": [
+        "wstrząśnienie mózgu",
+        "stopnie"
+      ]
+    },
+    {
+      "id": 79,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Jak dzielimy krwiaki wewnątrzczaszkowe ze względu na lokalizację i dynamikę rozwoju?",
+      "back": "• Wg lokalizacji: nadtwardówkowy, podtwardówkowy, śródmózgowy.\n• Wg dynamiki rozwoju: ostry, podostry, przewlekły.",
+      "high_priority": true,
+      "page": 31,
+      "source": "str. 1–43",
+      "tags": [
+        "krwiak",
+        "klasyfikacja"
+      ]
+    },
+    {
+      "id": 80,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Jakie objawy świadczą o obecności krwiaka wewnątrzczaszkowego?",
+      "back": "Niesymetryczność objawów neurologicznych:\n1. Nierówność źrenic (szeroka źrenica PO STRONIE KRWIAKA).\n2. Zbaczanie gałek ocznych („patrzą na krwiak”).\n3. Porażenie kończyn PO STRONIE PRZECIWNEJ.\n4. Niesymetryczność odruchów kończyn.",
+      "high_priority": true,
+      "page": 32,
+      "source": "str. 1–43",
+      "tags": [
+        "krwiak",
+        "objawy"
+      ]
+    },
+    {
+      "id": 81,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Jakie są zasady leczenia urazów czaszkowo-mózgowych, wstrząśnienia mózgu i krwiaków?",
+      "back": "• Urazy ciężkie: monitorowanie (ciasnota wewnątrzczaszkowa), intubacja nieprzytomnych, tlenoterapia, leki przeciwobrzękowe i diuretyki, wyrównanie hemodynamiczne we wstrząsie, leki p/bólowe z ograniczeniem narkotyków, leki p/drgawkowe i poprawiające przepływ mózgowy.\n• Złamanie podstawy czaszki: antybiotyki i leki odwadniające. Rozdarcie opony twardej: operacja.\n• Wstrząśnienie mózgu: hospitalizacja, leczenie spoczynkowe, tlenoterapia, leki przeciwobrzękowe i uspokajające.\n• Krwiak wewnątrzczaszkowy: trepanacja i usunięcie krwiaka.",
+      "high_priority": false,
+      "page": 33,
+      "source": "str. 1–43",
+      "tags": [
+        "urazy głowy",
+        "leczenie"
+      ]
+    },
+    {
+      "id": 82,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Jak należy ułożyć pacjenta po urazie czaszkowo-mózgowym i co założyć przy podejrzeniu urazu kręgosłupa?",
+      "back": "• Pozycja płaska z głową uniesioną pod kątem 30° — ułatwia przepływ mózgowy i przeciwdziała obrzękowi mózgu.\n• W przypadku urazu kręgosłupa: założyć sztywny kołnierz Schanza stabilizujący kręgosłup.",
+      "high_priority": true,
+      "page": 36,
+      "source": "str. 1–43",
+      "tags": [
+        "urazy głowy",
+        "pielęgniarstwo",
+        "pozycja"
+      ]
+    },
+    {
+      "id": 83,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Jak interpretować zmiany ciśnienia, tętna i temperatury u pacjenta po urazie czaszkowo-mózgowym?",
+      "back": "• Spadek RR + przyspieszone, słabo wyczuwalne, nieregularne tętno → narastający wstrząs (często hipowolemiczny).\n• WZROST ciśnienia tętniczego + stopniowe ZWALNIANIE tętna → objawy narastania ciasnoty śródczaszkowej!\n• Wzrost temperatury → stan zapalny (np. ZOMR, zakażenie rany/kości) lub uszkodzenie pnia mózgu.\n• Obniżenie temperatury → ciężkie uszkodzenie mózgu.\n(Ponadto obserwacja wycieków PMR, drgawek, porażeń).",
+      "high_priority": true,
+      "page": 37,
+      "source": "str. 1–43",
+      "tags": [
+        "urazy głowy",
+        "parametry",
+        "ciasnota śródczaszkowa"
+      ]
+    },
+    {
+      "id": 84,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Co to jest zatorowość płucna i skąd najczęściej pochodzą skrzepliny?",
+      "back": "Zamknięcie lub zwężenie tętnicy płucnej lub części jej rozgałęzień przez skrzepliny.\nNajczęstsze źródło: skrzepliny powstałe w żyłach głębokich kończyn dolnych lub miednicy mniejszej (rzadziej: żyły górnej połowy ciała, kule cholesterolu, pęcherzyk powietrza, płyn owodniowy).",
+      "high_priority": true,
+      "page": 39,
+      "source": "str. 1–43",
+      "tags": [
+        "zatorowość płucna"
+      ]
+    },
+    {
+      "id": 85,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Jakie są najczęstsze objawy zatorowości płucnej?",
+      "back": "• Nagła duszność\n• Ból w klatce piersiowej nasilający się przy głębokim wdechu lub kaszlu\n• Tachypnoë (przyspieszenie oddechów) i tachykardia (przyspieszenie akcji serca)\n• Kaszel, niekiedy krwioplucie\n• Spadek saturacji (SpO₂), niepokój i lęk, nadmierna potliwość\n• W ciężkich przypadkach: hipotensja, sinica, omdlenie, utrata przytomności, wstrząs, NZK.",
+      "high_priority": true,
+      "page": 39,
+      "source": "str. 1–43",
+      "tags": [
+        "zatorowość płucna",
+        "objawy"
+      ]
+    },
+    {
+      "id": 86,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Co obejmuje Triada Virchowa (czynniki ryzyka zakrzepicy żył głębokich i zatorowości płucnej)?",
+      "back": "1. Zwolnienie przepływu krwi (np. wskutek unieruchomienia kończyny lub ucisku żył).\n2. Obecność czynników zwiększających aktywność układu krzepnięcia (nadkrzepliwości wrodzone i nabyte).\n3. Uszkodzenie ściany naczyniowej (np. uraz lub mikrourazy podczas operacji kończyny dolnej).",
+      "high_priority": true,
+      "page": 40,
+      "source": "str. 1–43",
+      "tags": [
+        "Triada Virchowa",
+        "zatorowość płucna"
+      ]
+    },
+    {
+      "id": 87,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Wymień 3 rodzaje udaru mózgu i ich mechanizm.",
+      "back": "1. Udar krwotoczny – pęknięcie ściany tętnicy mózgowej i krwotok śródmózgowy lub podpajęczynówkowy.\n2. Udar niedokrwienny – niedrożność tętnicy zaopatrującej część mózgu w krew (np. miażdżyca, migotanie przedsionków).\n3. Udar żylny – zakrzepica zatok żylnych mózgowia.",
+      "high_priority": true,
+      "page": 41,
+      "source": "str. 1–43",
+      "tags": [
+        "udar mózgu",
+        "klasyfikacja"
+      ]
+    },
+    {
+      "id": 88,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Rozwiń akronim BE FAST (rozpoznawanie objawów udaru mózgu).",
+      "back": "• B (Balance) – nagła utrata równowagi lub koordynacji\n• E (Eyes) – zaburzenia widzenia\n• F (Face) – opadanie kącika ust / asymetria twarzy\n• A (Arms / legs) – osłabienie lub niedowład kończyny\n• S (Speech) – trudności z mówieniem lub rozumieniem mowy\n• T (Time) – czas! Natychmiast wezwać pogotowie",
+      "high_priority": true,
+      "page": 42,
+      "source": "str. 1–43",
+      "tags": [
+        "udar mózgu",
+        "BE FAST"
+      ]
+    },
+    {
+      "id": 89,
+      "category": "Stany nagłe w geriatrii",
+      "front": "Jakie są okna czasowe dla leczenia trombolitycznego i trombektomii mechanicznej w udarze mózgu?",
+      "back": "• Leczenie trombolityczne (np. alteplaza / Actilyse): w ciągu 4,5 godziny od wystąpienia objawów udaru, po uprzednim wykluczeniu krwawienia śródczaszkowego.\n• Trombektomia mechaniczna: do 6 godzin od wystąpienia objawów.",
+      "high_priority": true,
+      "page": 42,
+      "source": "str. 1–43",
+      "tags": [
+        "udar mózgu",
+        "tromboliza",
+        "trombektomia",
+        "liczby"
+      ]
+    },
+    {
+      "id": 90,
+      "category": "Trombektomia mechaniczna",
+      "front": "W jakim oknie czasowym powinno się wykonać trombektomię mechaniczną?",
+      "back": "Do 6 godzin od wystąpienia objawów.",
+      "high_priority": true,
+      "page": 43,
+      "source": "str. 43–87",
+      "tags": [
+        "czas",
+        "udar",
+        "leczenie"
+      ]
+    },
+    {
+      "id": 91,
+      "category": "Zawał mięśnia sercowego",
+      "front": "Jaki jest mechanizm powstawania zawału mięśnia sercowego i od czego zależy rozległość martwicy?",
+      "back": "Dochodzi do zablokowania jednego lub kilku naczyń wieńcowych doprowadzających krew do mięśnia sercowego, co powoduje obumieranie (martwicę) nieukrwionych obszarów. Im dłużej naczynie jest zamknięte, tym większy obszar ulega martwicy, co prowadzi do zaburzeń pracy serca i ostatecznie do nagłego zatrzymania krążenia.",
+      "high_priority": false,
+      "page": 44,
+      "source": "str. 43–87",
+      "tags": [
+        "definicja",
+        "patomechanizm"
+      ]
+    },
+    {
+      "id": 92,
+      "category": "Zawał mięśnia sercowego",
+      "front": "Jakie są charakterystyczne cechy bólu w zawale mięśnia sercowego oraz objawy towarzyszące?",
+      "back": "Ból:\n• trwa dłużej niż 20 minut\n• zlokalizowany najczęściej w klatce piersiowej – za mostkiem\n• zwykle bardzo silny, piekący, dławiący, gniotący lub ściskający\n\nObjawy towarzyszące:\n• zawroty głowy, osłabienie\n• duszności",
+      "high_priority": true,
+      "page": 45,
+      "source": "str. 43–87",
+      "tags": [
+        "objawy"
+      ]
+    },
+    {
+      "id": 93,
+      "category": "Zawał mięśnia sercowego",
+      "front": "Jakie badanie wykonuje się przed wyborem metody leczenia zawału mięśnia sercowego?",
+      "back": "Koronarografię – badanie obrazujące anatomię tętnic wieńcowych. Na jej podstawie kardiolog (często w porozumieniu z kardiochirurgiem i chorym) wybiera metodę leczenia.",
+      "high_priority": false,
+      "page": 46,
+      "source": "str. 43–87",
+      "tags": [
+        "diagnostyka",
+        "leczenie"
+      ]
+    },
+    {
+      "id": 94,
+      "category": "Zawał mięśnia sercowego",
+      "front": "Na czym polega angioplastyka tętnic wieńcowych?",
+      "back": "Polega na wprowadzeniu specjalnego cewnika balonowego w miejsce zwężenia tętnicy wieńcowej i rozprężeniu balona, co poszerza światło naczynia. Zwykle wszczepia się też stent (metalową sprężynkę podtrzymującą ścianę naczynia), aby zmniejszyć ryzyko nawrotu zwężenia.",
+      "high_priority": true,
+      "page": 46,
+      "source": "str. 43–87",
+      "tags": [
+        "leczenie",
+        "zabieg"
+      ]
+    },
+    {
+      "id": 95,
+      "category": "Zawał mięśnia sercowego",
+      "front": "Na czym polega pomostowanie aortalno-wieńcowe (CABG)?",
+      "back": "Tzw. operacja założenia bajpasów (coronary artery bypass grafting – CABG). Polega na połączeniu aorty z tętnicą wieńcową za miejscem zwężenia lub niedrożności, dzięki czemu omija się chore miejsce i krew prawidłowo napływa do mięśnia sercowego.",
+      "high_priority": true,
+      "page": 46,
+      "source": "str. 43–87",
+      "tags": [
+        "leczenie",
+        "zabieg"
+      ]
+    },
+    {
+      "id": 96,
+      "category": "Zespół słabości (Frailty)",
+      "front": "Jakie są inne nazwy zespołu słabości?",
+      "back": "Zespół kruchości, zespół wyczerpania rezerw, frailty syndrome (FS).",
+      "high_priority": false,
+      "page": 47,
+      "source": "str. 43–87",
+      "tags": [
+        "definicja",
+        "nazewnictwo"
+      ]
+    },
+    {
+      "id": 97,
+      "category": "Zespół słabości (Frailty)",
+      "front": "Jak Amerykańskie Towarzystwo Geriatryczne definiuje zespół słabości (FS)?",
+      "back": "Jako zespół fizjologiczny starzejącego się organizmu, którego głównym wyznacznikiem jest zmniejszenie rezerwy adaptacyjnej na poziomie wielonarządowym, zmniejszona odporność na czynniki stresogenne oraz utrata rezerwy fizjologicznej, połączona z zaburzeniami regulacji endokrynologicznej i dysfunkcją układu immunologicznego.",
+      "high_priority": true,
+      "page": 48,
+      "source": "str. 43–87",
+      "tags": [
+        "definicja"
+      ]
+    },
+    {
+      "id": 98,
+      "category": "Zespół słabości (Frailty)",
+      "front": "Czy zespół kruchości jest naturalną i nieuniknioną konsekwencją starzenia się?",
+      "back": "Nie. Zespół kruchości nie jest naturalną ani nieuniknioną konsekwencją starzenia się – jest stanem zwiększonej podatności na stresory wynikającym ze zmniejszenia rezerw fizjologicznych i ograniczonej zdolności do utrzymania homeostazy.",
+      "high_priority": true,
+      "page": 48,
+      "source": "str. 43–87",
+      "tags": [
+        "definicja",
+        "pułapka egzaminacyjna"
+      ]
+    },
+    {
+      "id": 99,
+      "category": "Zespół słabości (Frailty)",
+      "front": "Jakie są 5 charakterystycznych objawów zespołu kruchości?",
+      "back": "1. Osłabienie\n2. Niezamierzona utrata masy ciała\n3. Zmniejszenie aktywności fizycznej\n4. Spowolnienie (np. chodu)\n5. Pogorszenie siły mięśniowej",
+      "high_priority": true,
+      "page": 48,
+      "source": "str. 43–87",
+      "tags": [
+        "objawy"
+      ]
+    },
+    {
+      "id": 100,
+      "category": "Zespół słabości (Frailty)",
+      "front": "Z jakimi zagrożeniami wiąże się zespół kruchości i czy jest procesem odwracalnym?",
+      "back": "Zagrożenia: zwiększone ryzyko upadków, niepełnosprawności, hospitalizacji, utraty samodzielności i zgonu oraz gorsza tolerancja chorób i leczenia.\n\nOdwracalność: NIE jest całkowicie nieodwracalny – wczesne wykrycie (zwłaszcza w fazie pre-frail) pozwala zahamować lub spowolnić jego rozwój (poprawa aktywności fizycznej, odżywienia, siły mięśniowej, leczenie współistniejących problemów, wsparcie).",
+      "high_priority": true,
+      "page": 49,
+      "source": "str. 43–87",
+      "tags": [
+        "rokowanie",
+        "postępowanie"
+      ]
+    },
+    {
+      "id": 101,
+      "category": "Zespół słabości (Frailty)",
+      "front": "Wymień trzy główne podejścia (modele) stosowane w ocenie zespołu kruchości.",
+      "back": "1. Model fizyczny (fenotyp Fried) – skupia się na objawach fizycznych (utrata masy ciała, mała aktywność, spowolnienie chodu, spadek siły mięśniowej, wyczerpanie).\n2. Model kumulacji deficytów (Frailty Index) – uwzględnia liczbę współistniejących problemów zdrowotnych i funkcjonalnych.\n3. Model wielowymiarowy – obejmuje sprawność fizyczną, funkcje poznawcze, stan psychiczny i sytuację społeczną.",
+      "high_priority": true,
+      "page": 51,
+      "source": "str. 43–87",
+      "tags": [
+        "diagnostyka",
+        "modele"
+      ]
+    },
+    {
+      "id": 102,
+      "category": "Zespół słabości (Frailty)",
+      "front": "Co oznaczają pojęcia cognitive frailty oraz social frailty?",
+      "back": "• Cognitive frailty – współistnienie fizycznego zespołu kruchości i łagodnych zaburzeń poznawczych bez otępienia.\n• Social frailty – ograniczenie kontaktów, aktywności i ról społecznych.",
+      "high_priority": false,
+      "page": 51,
+      "source": "str. 43–87",
+      "tags": [
+        "definicja"
+      ]
+    },
+    {
+      "id": 103,
+      "category": "Majaczenie (Delirium)",
+      "front": "Czym jest majaczenie (delirium) i kiedy może się rozwijać?",
+      "back": "Jest często spotykanym zaburzeniem neuropoznawczym – NIE jest „chorobą psychiczną”, lecz nieswoistym zespołem objawów.\nRozwija się w przebiegu:\n• poważnych chorób somatycznych\n• odstawienia niektórych leków lub substancji psychoaktywnych bądź zatrucia nimi\n• zabiegów chirurgicznych w znieczuleniu ogólnym",
+      "high_priority": true,
+      "page": 53,
+      "source": "str. 43–87",
+      "tags": [
+        "definicja",
+        "etiologia"
+      ]
+    },
+    {
+      "id": 104,
+      "category": "Majaczenie (Delirium)",
+      "front": "Jakie objawy występują w rozwiniętym delirium i co wyraźnie odróżnia je od otępienia?",
+      "back": "• Zawsze zaburzenia orientacji w miejscu i czasie; chory nie poznaje rodziny/opiekunów.\n• Typowe zaburzenia spostrzegania – głównie omamy wzrokowe (chory może „podejmować z nimi walkę”, być agresywny, próbować wyjść przez okno – próba „oswobodzenia się”).\n• Cechą wyraźnie odróżniającą delirium od otępienia jest zmienny (fluktuujący) przebieg – drastyczne zmiany nasilenia objawów w krótkim czasie.",
+      "high_priority": true,
+      "page": 53,
+      "source": "str. 43–87",
+      "tags": [
+        "objawy",
+        "różnicowanie"
+      ]
+    },
+    {
+      "id": 105,
+      "category": "Majaczenie (Delirium)",
+      "front": "Jak często zaburzenia świadomości (delirium) pozostają nierozpoznane lub błędnie rozpoznane?",
+      "back": "• W ok. 70% przypadków pozostają nierozpoznane i nieleczone lub błędnie rozpoznane i błędnie leczone.\n• U ok. 40% osób błędnie rozpoznaje się depresję.\n• Prawdopodobnie jeszcze wyższy jest odsetek błędnego rozpoznania otępienia (lub jego nasilenia).",
+      "high_priority": false,
+      "page": 53,
+      "source": "str. 43–87",
+      "tags": [
+        "epidemiologia"
+      ]
+    },
+    {
+      "id": 106,
+      "category": "Majaczenie (Delirium)",
+      "front": "Jakie trzy postaci majaczenia wyróżniamy?",
+      "back": "1. Hiperaktywne – zwiększona aktywność ruchowa, zmienność nastroju, pobudzenie, zachowania agresywne.\n2. Hipoaktywne – zmniejszenie aktywności psychoruchowej aż do stuporu; chorzy wydają się wycofani, „zbyt spokojni” i senni.\n3. Mieszane – występują zaburzenia świadomości i uwagi, którym nie towarzyszą zmiany aktywności ruchowej (wg slajdu).",
+      "high_priority": true,
+      "page": 54,
+      "source": "str. 43–87",
+      "tags": [
+        "klasyfikacja",
+        "objawy"
+      ]
+    },
+    {
+      "id": 107,
+      "category": "Majaczenie (Delirium)",
+      "front": "Czym jest stupor w przebiegu majaczenia hipoaktywnego?",
+      "back": "Stan zmniejszonej reaktywności na bodźce w połączeniu z co najmniej częściowym zaburzeniem świadomości, zwłaszcza co do otoczenia.",
+      "high_priority": false,
+      "page": 54,
+      "source": "str. 43–87",
+      "tags": [
+        "definicja"
+      ]
+    },
+    {
+      "id": 108,
+      "category": "Majaczenie (Delirium)",
+      "front": "Jakie są kryteria diagnostyczne majaczenia według DSM-5?",
+      "back": "A. Zaburzenia świadomości (dezorientacja w czasie i przestrzeni) i uwagi (koncentracja, przerzutność, utrzymywanie).\nB. Szybki rozwój (godziny do dni, zwykle 1–2 dni), nasilenie zmienia się w ciągu doby.\nC. Możliwe zaburzenia poznawcze (pamięć, język, wzrokowo-przestrzenne) i/lub psychotyczne (zwłaszcza omamy).\nD. Objawy z A i C nie wynikają z innych zaburzeń neuropoznawczych (np. Alzheimera) ani ze śpiączki.\nE. Bezpośrednie następstwo choroby somatycznej, zatrucia lub odstawienia leków/substancji psychoaktywnych.",
+      "high_priority": true,
+      "page": 54,
+      "source": "str. 43–87",
+      "tags": [
+        "kryteria",
+        "diagnostyka"
+      ]
+    },
+    {
+      "id": 109,
+      "category": "Majaczenie (Delirium)",
+      "front": "Wymień 4 najważniejsze czynniki ryzyka majaczenia.",
+      "back": "1. Wiek ≥65 lat\n2. Zaburzenia czynności poznawczych i/lub otępienie\n3. Ciężka choroba somatyczna\n4. Złamanie szyjki kości udowej",
+      "high_priority": true,
+      "page": 54,
+      "source": "str. 43–87",
+      "tags": [
+        "czynniki ryzyka"
+      ]
+    },
+    {
+      "id": 110,
+      "category": "Majaczenie (Delirium)",
+      "front": "Jakie leki stosuje się w farmakoterapii majaczenia?",
+      "back": "• Haloperidol (klasyczny lek przeciwpsychotyczny) – prawdopodobnie najskuteczniejszy.\n• Kwetiapina (atypowy lek przeciwpsychotyczny) – również istnieją dane wskazujące na jej efektywność.",
+      "high_priority": true,
+      "page": 54,
+      "source": "str. 43–87",
+      "tags": [
+        "leki",
+        "leczenie"
+      ]
+    },
+    {
+      "id": 111,
+      "category": "Majaczenie (Delirium)",
+      "front": "Porównaj początek, przebieg i poziom świadomości w depresji, majaczeniu i otępieniu.",
+      "back": "• Depresja: początek stopniowy (tygodnie–miesiące); przebieg względnie stały (możliwe wahania); świadomość zwykle prawidłowa.\n• Majaczenie: początek nagły (godziny–dni); przebieg fluktuujący (zmiany w ciągu doby); świadomość często zaburzona lub zmienna.\n• Otępienie: początek powolny, podstępny (miesiące–lata); przebieg przewlekły, stopniowo postępujący; świadomość zwykle prawidłowa do późnych stadiów.",
+      "high_priority": true,
+      "page": 55,
+      "source": "str. 43–87",
+      "tags": [
+        "różnicowanie",
+        "tabela"
+      ]
+    },
+    {
+      "id": 112,
+      "category": "Majaczenie (Delirium)",
+      "front": "Porównaj uwagę/koncentrację, świadomość własnych trudności oraz omamy w depresji, majaczeniu i otępieniu.",
+      "back": "• Uwaga i koncentracja: depresja – mogą być osłabione; majaczenie – wyraźnie zaburzone (cecha charakterystyczna); otępienie – początkowo względnie zachowane, pogarszają się z postępem.\n• Świadomość własnych trudności: depresja – często zachowana (pacjent podkreśla trudności); majaczenie – zmienna; otępienie – często ograniczona (możliwa anosognozja).\n• Omamy: depresja – nietypowe (tylko w ciężkiej z objawami psychotycznymi); majaczenie – stosunkowo częste, szczególnie wzrokowe; otępienie – zależnie od rodzaju i stadium.",
+      "high_priority": true,
+      "page": 55,
+      "source": "str. 43–87",
+      "tags": [
+        "różnicowanie",
+        "tabela"
+      ]
+    },
+    {
+      "id": 113,
+      "category": "Majaczenie (Delirium)",
+      "front": "Porównaj odwracalność, ADL/IADL oraz „najważniejszą wskazówkę” w depresji, majaczeniu i otępieniu.",
+      "back": "• Depresja: często znaczna poprawa po leczeniu; ADL zaniedbywane z braku energii, IADL poprawiają się po leczeniu; wskazówka: „Nie mam siły, nie potrafię, pamięć mi się pogorszyła”.\n• Majaczenie: potencjalnie odwracalne po leczeniu przyczyny; nagłe pogorszenie ADL i IADL; wskazówka: „Wczoraj funkcjonował normalnie, dziś jest zupełnie inny”.\n• Otępienie: najczęściej nieodwracalne i postępujące; IADL pogarszają się zwykle wcześniej niż ADL; wskazówka: „Od miesięcy/lat stopniowo radzi sobie coraz gorzej”.",
+      "high_priority": true,
+      "page": 55,
+      "source": "str. 43–87",
+      "tags": [
+        "różnicowanie",
+        "tabela"
+      ]
+    },
+    {
+      "id": 114,
+      "category": "Majaczenie (Delirium)",
+      "front": "Do czego służy skala CAM i jakie warunki muszą być spełnione do rozpoznania majaczenia?",
+      "back": "Skala CAM służy do oceny jakościowych zaburzeń świadomości (splątanie/majaczenie).\nDo rozpoznania muszą być spełnione WSZYSTKIE 3 warunki:\n1. Ostry początek i fluktuujący przebieg ORAZ\n2. Brak koncentracji uwagi (rozproszenie) ORAZ\n3. Zdezorganizowane/niespójne myślenie LUB zmieniony poziom świadomości (nadmierna lub zmniejszona aktywność).",
+      "high_priority": true,
+      "page": 56,
+      "source": "str. 43–87",
+      "tags": [
+        "skale",
+        "diagnostyka",
+        "kryteria"
+      ]
+    },
+    {
+      "id": 115,
+      "category": "Majaczenie (Delirium)",
+      "front": "Wymień niemodyfikowalne czynniki ryzyka majaczenia (wg tabeli z prezentacji).",
+      "back": "Cechy demograficzne:\n• wiek, płeć, samotne zamieszkiwanie, alkohol, palenie tytoniu\n\nPrzewlekłe choroby:\n• choroby układu krążenia\n• zaburzenia poznawcze\n• choroby układu oddechowego",
+      "high_priority": false,
+      "page": 57,
+      "source": "str. 43–87",
+      "tags": [
+        "czynniki ryzyka"
+      ]
+    },
+    {
+      "id": 116,
+      "category": "Majaczenie (Delirium)",
+      "front": "Wymień modyfikowalne czynniki ryzyka majaczenia (wg tabeli z prezentacji).",
+      "back": "• Przyjęcie do szpitala w trybie nagłym, długość hospitalizacji\n• Izolacja, brak dostępu do światła dziennego, brak wizyt osób bliskich\n• Zastosowanie unieruchomienia\n• Gorączka\n• Stosowanie drenów i cewników\n• Leki psychoaktywne, sedacja\n• Niemożność normalnego odżywiania się",
+      "high_priority": false,
+      "page": 57,
+      "source": "str. 43–87",
+      "tags": [
+        "czynniki ryzyka"
+      ]
+    },
+    {
+      "id": 117,
+      "category": "Majaczenie (Delirium)",
+      "front": "Kiedy można zastosować przymus bezpośredni (art. 18 Ustawy o ochronie zdrowia psychicznego)?",
+      "back": "Wobec osoby z zaburzeniami psychicznymi lub chorej psychicznie, gdy:\n• dopuszcza się zamachu na zdrowie swoje lub innej osoby,\n• działa przeciw bezpieczeństwu powszechnemu,\n• w sposób gwałtowny niszczy lub uszkadza przedmioty w otoczeniu,\n• poważnie zakłóca lub uniemożliwia funkcjonowanie szpitala psychiatrycznego,\n• aby zapobiec samowolnemu opuszczeniu szpitala psychiatrycznego przez pacjenta przebywającego w nim bez zgody.",
+      "high_priority": true,
+      "page": 58,
+      "source": "str. 43–87",
+      "tags": [
+        "prawo",
+        "postępowanie"
+      ]
+    },
+    {
+      "id": 118,
+      "category": "Majaczenie (Delirium)",
+      "front": "Na jaki czas stosuje się i przedłuża przymus bezpośredni?",
+      "back": "Początkowo na 4 godziny, a następnie może być przedłużany na kolejne okresy 6-godzinne. Powinien trwać tylko do czasu ustania przyczyn jego zastosowania.",
+      "high_priority": true,
+      "page": 58,
+      "source": "str. 43–87",
+      "tags": [
+        "prawo",
+        "czas"
+      ]
+    },
+    {
+      "id": 119,
+      "category": "Osteoporoza",
+      "front": "Czym jest osteoporoza i jak klasyfikuje ją WHO?",
+      "back": "Ogólnoustrojowa choroba szkieletu z ubytkiem masy i jakości kości (spadek gęstości i zaburzenia mikroarchitektury → patologiczna budowa kości), prowadząca do większej łamliwości nawet przy niewielkich urazach.\nWHO klasyfikuje osteoporozę jako „epidemię” XXI wieku.",
+      "high_priority": false,
+      "page": 60,
+      "source": "str. 43–87",
+      "tags": [
+        "definicja"
+      ]
+    },
+    {
+      "id": 120,
+      "category": "Osteoporoza",
+      "front": "Jaka część kobiet i mężczyzn po 50. r.ż. spełnia kryteria osteoporozy?",
+      "back": "Po 50. roku życia kryteria osteoporozy spełnia ok. 1/3 kobiet i ok. 1/8 mężczyzn (częściej chorują kobiety).",
+      "high_priority": false,
+      "page": 62,
+      "source": "str. 43–87",
+      "tags": [
+        "epidemiologia"
+      ]
+    },
+    {
+      "id": 121,
+      "category": "Osteoporoza",
+      "front": "Jak definiuje się złamanie niskoenergetyczne?",
+      "back": "Złamanie pod wpływem siły, która nie łamie zdrowej kości – np. upadek z wysokości własnego ciała lub wystąpienie złamania samoistnego. Jest to typowe wczesne powikłanie osteoporozy.",
+      "high_priority": true,
+      "page": 62,
+      "source": "str. 43–87",
+      "tags": [
+        "definicja",
+        "powikłania"
+      ]
+    },
+    {
+      "id": 122,
+      "category": "Osteoporoza",
+      "front": "Jaki jest podstawowy podział osteoporozy ze względu na lokalizację?",
+      "back": "• Miejscowa – obejmuje wybrane okolice (po unieruchomieniu, zapaleniu) – zjawisko wtórne.\n• Uogólniona – obejmuje cały szkielet w różnym stopniu (wiek, choroby, metabolizm).",
+      "high_priority": false,
+      "page": 64,
+      "source": "str. 43–87",
+      "tags": [
+        "klasyfikacja"
+      ]
+    },
+    {
+      "id": 123,
+      "category": "Osteoporoza",
+      "front": "Jaki jest podstawowy podział osteoporozy ze względu na etiologię?",
+      "back": "• Pierwotna: idiopatyczna oraz inwolucyjna (typ I pomenopauzalna, typ II starcza).\n• Wtórna: konsekwencja innych schorzeń, leków lub czynników środowiskowych.",
+      "high_priority": true,
+      "page": 65,
+      "source": "str. 43–87",
+      "tags": [
+        "klasyfikacja",
+        "etiologia"
+      ]
+    },
+    {
+      "id": 124,
+      "category": "Osteoporoza",
+      "front": "Scharakteryzuj osteoporozę pomenopauzalną (typ I).",
+      "back": "• Występowanie: najczęściej 5.–7. dekada życia u kobiet.\n• Mechanizmy: spadek estradiolu (spadek funkcji endokrynnej jajnika), udział przytarczyc (gorsze wchłanianie wapnia).\n• Typowe złamania: kręgi i dalsza część kości promieniowej.",
+      "high_priority": true,
+      "page": 66,
+      "source": "str. 43–87",
+      "tags": [
+        "klasyfikacja",
+        "patomechanizm"
+      ]
+    },
+    {
+      "id": 125,
+      "category": "Osteoporoza",
+      "front": "Scharakteryzuj osteoporozę starczą (typ II).",
+      "back": "• Występowanie: po 70. roku życia, u obu płci.\n• Przyczyna: procesy starzenia szkieletu.\n• Typowe złamania: kręgi i szyjka kości udowej.",
+      "high_priority": true,
+      "page": 67,
+      "source": "str. 43–87",
+      "tags": [
+        "klasyfikacja"
+      ]
+    },
+    {
+      "id": 126,
+      "category": "Osteoporoza",
+      "front": "Wymień niemodyfikowalne czynniki ryzyka osteoporozy.",
+      "back": "• Wiek (kobiety ≥65 lat, mężczyźni ≥70 lat), wczesna menopauza\n• Płeć żeńska (szybsza utrata BMD około menopauzy)\n• Predyspozycje rodzinne i rasowe\n• Drobna budowa ciała",
+      "high_priority": true,
+      "page": 68,
+      "source": "str. 43–87",
+      "tags": [
+        "czynniki ryzyka"
+      ]
+    },
+    {
+      "id": 127,
+      "category": "Osteoporoza",
+      "front": "Wymień modyfikowalne czynniki ryzyka osteoporozy.",
+      "back": "• Mała aktywność fizyczna, unieruchomienie\n• Niewłaściwa dieta: mało wapnia i witaminy D, nadmiar fosforanów/sodu\n• Używki: palenie tytoniu, nadmiar alkoholu, dużo kawy\n• Leki: szczególnie przewlekłe glikokortykosteroidy (GKS)",
+      "high_priority": true,
+      "page": 69,
+      "source": "str. 43–87",
+      "tags": [
+        "czynniki ryzyka"
+      ]
+    },
+    {
+      "id": 128,
+      "category": "Osteoporoza",
+      "front": "Jakie są zasady profilaktyki dietetycznej i stylu życia w osteoporozie?",
+      "back": "• Wapń + witamina D jako podstawa (dieta > suplementy, gdy możliwe).\n• Produkty mleczne, ryby, jaja (porcja nabiału do każdego posiłku).\n• Warzywa/owoce (wit. C), warzywa liściaste (wit. K), kontrola białka i soli.\n• Regularny ruch: ćwiczenia oporowe, chód, trening równowagi.",
+      "high_priority": false,
+      "page": 70,
+      "source": "str. 43–87",
+      "tags": [
+        "profilaktyka",
+        "dieta"
+      ]
+    },
+    {
+      "id": 129,
+      "category": "Osteoporoza",
+      "front": "Jakie są objawy i typowe lokalizacje złamań niskoenergetycznych w osteoporozie?",
+      "back": "• Często bezobjawowa aż do pierwszego złamania.\n• Objawy: ból pleców, „wdowi garb”, spadek wzrostu, zaburzenia postawy i oddychania.\n• Typowe złamania niskoenergetyczne: nadgarstek (dalsza część kości promieniowej), kręgi, szyjka kości udowej.",
+      "high_priority": true,
+      "page": 71,
+      "source": "str. 43–87",
+      "tags": [
+        "objawy",
+        "powikłania"
+      ]
+    },
+    {
+      "id": 130,
+      "category": "Osteoporoza",
+      "front": "Dlaczego złamania kręgów i szyjki kości udowej w osteoporozie są szczególnie groźne?",
+      "back": "• Kręgi: często występują bez upadku; mogą powodować dolegliwości brzuszne i oddechowe.\n• Szyjka kości udowej: wysoka chorobowość i śmiertelność, trwała niesprawność.\n• Każde przebyte złamanie zwiększa ryzyko kolejnych.",
+      "high_priority": false,
+      "page": 72,
+      "source": "str. 43–87",
+      "tags": [
+        "powikłania",
+        "rokowanie"
+      ]
+    },
+    {
+      "id": 131,
+      "category": "Osteoporoza",
+      "front": "Co obejmuje diagnostyka osteoporozy na etapie POZ i do czego służy kalkulator FRAX?",
+      "back": "• Wywiad: wiek, utrata wzrostu, BMI, upadki, złamania, leki, używki, choroby.\n• Kalkulator FRAX: określa 10-letnie ryzyko wystąpienia złamań na podstawie indywidualnych czynników pacjenta (pomaga dobrać postępowanie).\n• Profilaktyka zawsze; leczenie po przekroczeniu progów ryzyka.",
+      "high_priority": true,
+      "page": 73,
+      "source": "str. 43–87",
+      "tags": [
+        "diagnostyka",
+        "FRAX"
+      ]
+    },
+    {
+      "id": 132,
+      "category": "Osteoporoza",
+      "front": "Jak interpretuje się wynik kalkulatora FRAX (progi kierowania na leczenie specjalistyczne)?",
+      "back": "• Ryzyko <10%: profilaktyka i ewentualna dalsza diagnostyka w zależności od stanu chorego.\n• Ryzyko >10% złamań w głównych lokalizacjach ORAZ >3% ryzyka złamania w obrębie szyjki kości udowej: skierowanie na leczenie specjalistyczne.",
+      "high_priority": true,
+      "page": 74,
+      "source": "str. 43–87",
+      "tags": [
+        "diagnostyka",
+        "FRAX",
+        "progi"
+      ]
+    },
+    {
+      "id": 133,
+      "category": "Osteoporoza",
+      "front": "Na jakich badaniach opiera się specjalista przy doborze farmakoterapii osteoporozy?",
+      "back": "1. Wyniki badania densytometrycznego (DXA)\n2. Poziom witaminy D w surowicy z oceną bilansu wapniowego\n3. Ocena aktywności markerów obrotu kostnego\n(Ponadto wg slajdu 36: RTG kręgosłupa w kierunku złamań, wybrane TK/USG, badania lab.: Ca, P, kreatynina, białko, morfologia, OB).",
+      "high_priority": false,
+      "page": 75,
+      "source": "str. 43–87",
+      "tags": [
+        "diagnostyka"
+      ]
+    },
+    {
+      "id": 134,
+      "category": "Osteoporoza",
+      "front": "Czym jest badanie DXA/DEXA i na czym polega?",
+      "back": "Badanie densytometryczne kości – dokładna procedura rentgenowska określająca gęstość mineralną kości (BMD – bone mineral density) i zawartość składników mineralnych (oraz poziom tkanki tłuszczowej i mięśniowej).\nPolega na wysłaniu dwóch wiązek promieniowania o różnej energii i pomiarze różnicy w ich pochłanianiu przez tkankę kostną. Wyniki podaje się jako odchylenia standardowe.",
+      "high_priority": true,
+      "page": 76,
+      "source": "str. 43–87",
+      "tags": [
+        "diagnostyka",
+        "DXA"
+      ]
+    },
+    {
+      "id": 135,
+      "category": "Osteoporoza",
+      "front": "W jakich lokalizacjach wykonuje się badanie densytometryczne (DXA) w zależności od wieku pacjenta?",
+      "back": "• Przed 65. r.ż.: najczęściej odcinek lędźwiowy kręgosłupa (L1–L4).\n• U osób starszych (ze zmianami zwyrodnieniowymi, dyskopatiami, skoliozami): odcinek bliższy kości udowej.\n• Bardzo rzadko (specjalne wskazania): 1/3 dystalna część przedramienia.",
+      "high_priority": true,
+      "page": 77,
+      "source": "str. 43–87",
+      "tags": [
+        "diagnostyka",
+        "DXA"
+      ]
+    },
+    {
+      "id": 136,
+      "category": "Osteoporoza",
+      "front": "Jakie jest kryterium WHO rozpoznania osteoporozy w badaniu DXA?",
+      "back": "T-score ≤ −2,5.",
+      "high_priority": true,
+      "page": 78,
+      "source": "str. 43–87",
+      "tags": [
+        "diagnostyka",
+        "kryteria",
+        "DXA"
+      ]
+    },
+    {
+      "id": 137,
+      "category": "Osteoporoza",
+      "front": "Czym różni się współczynnik T-score od Z-score w densytometrii i o czym trzeba pamiętać przy ich analizie?",
+      "back": "• T-score – porównuje gęstość kości osoby badanej z gęstością kości osób zdrowych tej samej płci w młodszym wieku.\n• Z-score – odnosi gęstość kości osoby badanej do osób tej samej płci i w tym samym wieku (grupa kontrolna).\n• Uwaga: nie można porównywać wyników uzyskanych innymi metodami, na innych aparatach ani w różnych lokalizacjach kostnych.",
+      "high_priority": true,
+      "page": 78,
+      "source": "str. 43–87",
+      "tags": [
+        "diagnostyka",
+        "DXA",
+        "różnicowanie"
+      ]
+    },
+    {
+      "id": 138,
+      "category": "Osteoporoza",
+      "front": "Wymień 3 grupy leków stosowanych w leczeniu osteoporozy wraz z przykładami.",
+      "back": "1. Leki antyresorpcyjne (hamujące aktywność komórek kościogubnych): bifosfoniany, kalcytonina, estrogenowa terapia zastępcza, denosumab.\n2. Leki stymulujące tworzenie kości: parathormon.\n3. Leki o podwójnym mechanizmie działania: ranelinian strontu.",
+      "high_priority": true,
+      "page": 79,
+      "source": "str. 43–87",
+      "tags": [
+        "leki",
+        "leczenie"
+      ]
+    },
+    {
+      "id": 139,
+      "category": "Osteoporoza",
+      "front": "Jakie elementy obejmuje kompleksowe leczenie i rehabilitacja w osteoporozie?",
+      "back": "Kompleksowe leczenie: farmakoterapia + suplementacja + rehabilitacja + modyfikacja stylu życia + prewencja upadków (cel: redukcja ryzyka złamań i ich następstw).\n\nRehabilitacja:\n• Kinezyterapia: ćwiczenia oporowe, równoważne, ogólnousprawniające, oddechowe (dobór indywidualny).\n• Fizykoterapia: TENS, krioterapia, magnetoterapia (wg wskazań).\n• Po złamaniach: zaopatrzenie + progresywne usprawnianie; możliwa hydroterapia.",
+      "high_priority": false,
+      "page": 79,
+      "source": "str. 43–87",
+      "tags": [
+        "leczenie",
+        "rehabilitacja"
+      ]
+    },
+    {
+      "id": 140,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Czym jest choroba zwyrodnieniowa stawów (ChZS / osteoartroza) i jakie zmiany jej towarzyszą?",
+      "back": "Połączenie procesu niszczenia chrząstek stawowych i wtórnych zmian w nasadach kostnych, co prowadzi do anatomicznego uszkodzenia stawu, upośledzenia jego czynności ruchowej i objawów bólowych.\nTowarzyszy jej powstawanie wyrośli kostnych (osteofitów) oraz wtórny proces zapalny w obrębie błony maziowej.",
+      "high_priority": true,
+      "page": 82,
+      "source": "str. 43–87",
+      "tags": [
+        "definicja",
+        "patomechanizm"
+      ]
+    },
+    {
+      "id": 141,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Jak dzieli się chorobę zwyrodnieniową stawów ze względu na przyczynę?",
+      "back": "• Pierwotna (idiopatyczna) – o nieznanej przyczynie.\n• Wtórna – wywołana miejscowymi uszkodzeniami struktury, nieprawidłowościami budowy stawu lub chorobami ogólnoustrojowymi oraz tkanek okołostawowych.",
+      "high_priority": false,
+      "page": 83,
+      "source": "str. 43–87",
+      "tags": [
+        "klasyfikacja"
+      ]
+    },
+    {
+      "id": 142,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Jak dzieli się idiopatyczną ChZS według American College of Rheumatology (ACR)?",
+      "back": "• Miejscowa: ręce, stopy, staw biodrowy, staw kolanowy, kręgosłup oraz inne pojedyncze miejsca (ramienny, barkowo-obojczykowy, skokowo-goleniowy, krzyżowo-biodrowy, skroniowo-żuchwowy).\n• Uogólniona: jednoczesne występowanie w co najmniej 3 stawach z powyższych lokalizacji.",
+      "high_priority": true,
+      "page": 84,
+      "source": "str. 43–87",
+      "tags": [
+        "klasyfikacja",
+        "kryteria"
+      ]
+    },
+    {
+      "id": 143,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Czym są i gdzie występują guzki Heberdena?",
+      "back": "Guzki z tkanki kostnej i chrzęstnej charakterystyczne dla choroby zwyrodnieniowej stawów rąk, występujące na grzbietowej powierzchni stawów międzypaliczkowych dalszych (DIP).",
+      "high_priority": true,
+      "page": 86,
+      "source": "str. 43–87",
+      "tags": [
+        "objawy",
+        "różnicowanie"
+      ]
+    },
+    {
+      "id": 144,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Czym są i gdzie występują guzki Boucharda?",
+      "back": "Guzki z tkanki kostnej i chrzęstnej charakterystyczne dla choroby zwyrodnieniowej stawów rąk, występujące na grzbietowej powierzchni stawów międzypaliczkowych bliższych (PIP) (w materiałach wymienione też stawy nadgarstkowo-śródręczne palców i kciuka).",
+      "high_priority": true,
+      "page": 87,
+      "source": "str. 43–87",
+      "tags": [
+        "objawy",
+        "różnicowanie"
+      ]
+    },
+    {
+      "id": 145,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Które stawy stóp są najczęściej zajęte w pierwotnej postaci ChZS?",
+      "back": "Pierwsze stawy śródstopno-palcowe (haluksy).",
+      "high_priority": false,
+      "page": 85,
+      "source": "str. 43–87",
+      "tags": [
+        "objawy"
+      ]
+    },
+    {
+      "id": 146,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Czym są guzki Boucharda i gdzie występują? (A gdzie występują guzki Heberdena?)",
+      "back": "Guzki Boucharda to charakterystyczne dla ChZS rąk guzki na grzbietowej powierzchni stawów międzypaliczkowych bliższych (PIP). Dla porównania: guzki Heberdena występują na stawach międzypaliczkowych dalszych (DIP).",
+      "high_priority": true,
+      "page": 87,
+      "source": "str. 87–130",
+      "subcategory": "Objawy"
+    },
+    {
+      "id": 147,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Jakie objawy dominują w obrazie klinicznym choroby zwyrodnieniowej stawów (ChZS)?",
+      "back": "• Ból (nasilający się w czasie ruchu i obciążenia, zmniejszający w spoczynku; w zaawansowanej chorobie także w spoczynku)\n• Sztywność poranna (trwająca ok. 30 min) oraz sztywność po odpoczynku\n• Poszerzanie się obrysów stawów (przebudowa kostna)\n• Zniekształcenia stawów (szpotawość, koślawość, podwichnięcia)\n• Niestabilność i ograniczenie ruchomości stawu\n• Zanik mięśni okołostawowych\n• Trzeszczenie w stawach",
+      "high_priority": true,
+      "page": 88,
+      "source": "str. 87–130",
+      "subcategory": "Obraz kliniczny"
+    },
+    {
+      "id": 148,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Na czym polega postępowanie terapeutyczne w ChZS?",
+      "back": "• Kinezyterapia\n• Zaopatrzenie ortopedyczne\n• Fizykoterapia (parafinoterapia, elektroterapia, krioterapia, balneoterapia)\n• Leczenie przeciwbólowe (głównie NLPZ)\n• Leczenie chirurgiczne (endoprotezoplastyka, osteotomia)\n• Leczenie uzdrowiskowe",
+      "high_priority": false,
+      "page": 89,
+      "source": "str. 87–130",
+      "subcategory": "Leczenie"
+    },
+    {
+      "id": 149,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Co to jest osteotomia?",
+      "back": "Działanie w ortopedii i chirurgii urazowej polegające na przecięciu kości w celu poprawy jej kształtu, skrócenia lub wydłużenia.",
+      "high_priority": false,
+      "page": 89,
+      "source": "str. 87–130",
+      "subcategory": "Leczenie"
+    },
+    {
+      "id": 150,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Jakie są zadania pielęgniarki w ChZS w zakresie edukacji, bólu i narządu ruchu?",
+      "back": "• Przekazanie choremu i rodzinie informacji o istocie choroby i trybie życia\n• Współudział w farmakoterapii (łagodzenie bólu) oraz nauka niefarmakologicznych metod radzenia sobie z bólem\n• Współudział w rehabilitacji ruchowej i fizykoterapii\n• Zapobieganie powikłaniom (usztywnienia, przykurcze, zaniki mięśniowe) poprzez zapewnienie ruchu we wszystkich stawach i właściwe ułożenie ciała\n• Adekwatnie częsta zmiana pozycji ciała w zależności od mobilności",
+      "high_priority": false,
+      "page": 90,
+      "source": "str. 87–130",
+      "subcategory": "Zadania pielęgniarki"
+    },
+    {
+      "id": 151,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Jaka dieta jest zalecana w ChZS i na co szczególnie należy wyczulić rodzinę pacjenta?",
+      "back": "Dieta: bogatobiałkowa, bogatowitaminowa, zawierająca sole wapnia i żelaza (Fe); przy otyłości — dieta redukcyjna.\nRodzinę należy wyczulić na problem nadopiekuńczości, która może szybko zniweczyć dotychczasowe wyniki rehabilitacji. Ponadto pielęgniarka informuje o sprzęcie do lokomocji/samoobsługi, pomocy społecznej i zapewnia wsparcie psychiczne.",
+      "high_priority": true,
+      "page": 92,
+      "source": "str. 87–130",
+      "subcategory": "Zadania pielęgniarki"
+    },
+    {
+      "id": 152,
+      "category": "Zesztywniające zapalenie stawów kręgosłupa (ZZSK)",
+      "front": "Czym jest zesztywniające zapalenie stawów kręgosłupa (ZZSK) i jak nazywa się charakterystyczny obraz kręgosłupa po fuzji kręgów?",
+      "back": "ZZSK to proces zapalny w obrębie stawów kręgosłupa i stawów krzyżowo-biodrowych, prowadzący do stopniowego usztywnienia całego kręgosłupa i klatki piersiowej. Fuzja i usztywnienie kręgów dają obraz tzw. „kręgosłupa w kształcie kija bambusowego”.",
+      "high_priority": true,
+      "page": 94,
+      "source": "str. 87–130",
+      "subcategory": "Definicja"
+    },
+    {
+      "id": 153,
+      "category": "Zesztywniające zapalenie stawów kręgosłupa (ZZSK)",
+      "front": "Jakie objawy dominują w obrazie klinicznym ZZSK i jakie powikłanie zdarza się w zaawansowanej chorobie?",
+      "back": "• Ból stawów krzyżowo-biodrowych i odcinka lędźwiowego promieniujący do pachwin, pośladków i stawów kolanowych\n• Sztywność poranna\n• Objawy ogólne: uczucie osłabienia, stany podgorączkowe, utrata masy ciała\nW zaawansowanym ZZSK zdarzają się złamania w usztywnionych odcinkach kręgosłupa.",
+      "high_priority": true,
+      "page": 96,
+      "source": "str. 87–130",
+      "subcategory": "Obraz kliniczny"
+    },
+    {
+      "id": 154,
+      "category": "Zesztywniające zapalenie stawów kręgosłupa (ZZSK)",
+      "front": "Jakie są cele leczenia i podstawy farmakoterapii w ZZSK?",
+      "back": "Cele: zmniejszenie bólu i sztywności, przywrócenie prawidłowej ruchomości kręgosłupa, utrzymanie prawidłowej postawy ciała, opóźnianie niepełnosprawności.\nFarmakoterapia: głównie leki przeciwbólowe, przeciwzapalne oraz modyfikujące przewlekły proces zapalny; przy dużym nasileniu zmian zapalnych także glikokortykosteroidy i leki immunosupresyjne.",
+      "high_priority": false,
+      "page": 97,
+      "source": "str. 87–130",
+      "subcategory": "Leczenie"
+    },
+    {
+      "id": 155,
+      "category": "Zesztywniające zapalenie stawów kręgosłupa (ZZSK)",
+      "front": "Na jakie 3 kluczowe (wyróżnione) obszary ukierunkowane jest postępowanie pielęgniarskie w ZZSK?",
+      "back": "1. Udział w leczeniu przeciwbólowym i usprawniającym (zmniejszanie przewlekłego bólu, objawów zapalnych i dotkliwej sztywności porannej stawów kręgosłupa).\n2. Zmniejszenie ryzyka powikłań oddechowych wynikających z ograniczonej ruchomości kręgosłupa i klatki piersiowej.\n3. Profilaktyka złamań w usztywnionych odcinkach kręgosłupa (szczególnie niebezpiecznych w odcinku szyjnym).",
+      "high_priority": true,
+      "page": 98,
+      "source": "str. 87–130",
+      "subcategory": "Postępowanie pielęgniarskie"
+    },
+    {
+      "id": 156,
+      "category": "Zesztywniające zapalenie stawów kręgosłupa (ZZSK)",
+      "front": "Jakie pozostałe zadania obejmuje postępowanie pielęgniarskie w ZZSK?",
+      "back": "• Pomoc w czynnościach samoobsługowych i lokomocji (ochrona stawów w okresie zaostrzenia)\n• Korygowanie zaburzeń postawy ciała\n• Poprawa stanu ogólnego (osłabienie, stany podgorączkowe, utrata masy ciała)\n• Pomoc w akceptacji choroby przewlekłej i niesprawności\n• Edukacja pacjenta oraz przygotowanie chorego i rodziny do samoopieki",
+      "high_priority": false,
+      "page": 99,
+      "source": "str. 87–130",
+      "subcategory": "Postępowanie pielęgniarskie"
+    },
+    {
+      "id": 157,
+      "category": "Reumatoidalne zapalenie stawów (RZS)",
+      "front": "Czym jest RZS, gdzie się rozpoczyna i jakie stawy zajmuje najczęściej na początku?",
+      "back": "RZS to przewlekła, ogólnoustrojowa choroba układowa tkanki łącznej o nieznanej etiologii, prowadząca do niszczenia chrząstki, kości i struktur okołostawowych. Rozpoczyna się w błonie maziowej (pogrubienie i wrastanie do przestrzeni stawowej). Charakteryzuje się symetrycznym zapaleniem stawów (początkowo najczęściej międzypaliczkowych bliższych i śródręczno-paliczkowych), zmianami pozastawowymi i przebiegiem z okresami zaostrzeń i remisji.",
+      "high_priority": true,
+      "page": 102,
+      "source": "str. 87–130",
+      "subcategory": "Definicja i patogeneza"
+    },
+    {
+      "id": 158,
+      "category": "Reumatoidalne zapalenie stawów (RZS)",
+      "front": "Jakie są główne objawy kliniczne RZS i ile trwa sztywność poranna?",
+      "back": "• Obrzęk stawów, ból\n• Sztywność poranna utrzymująca się do 1 godz. (dla porównania w ChZS ok. 30 min)\n• Ogólne osłabienie, męczliwość, ból mięśni\nPierwsze dolegliwości dotyczą zwykle drobnych stawów rąk; deformacje stawowe są późnym objawem.",
+      "high_priority": true,
+      "page": 103,
+      "source": "str. 87–130",
+      "subcategory": "Objawy kliniczne"
+    },
+    {
+      "id": 159,
+      "category": "Reumatoidalne zapalenie stawów (RZS)",
+      "front": "Wymień zmiany pozastawowe występujące w RZS.",
+      "back": "• Uszkodzenia nerwów obwodowych\n• Zmiany zapalne naczyń krwionośnych\n• Zapalenie mięśnia sercowego, osierdzia i wsierdzia\n• Zapalenie opłucnej, śródmiąższowe włóknienie płuc\n• Zapalenie twardówki i spojówek\n• Skrobiawica nerek\n• Guzki reumatoidalne, powiększone węzły chłonne\n• Zaniki mięśniowe (po zapaleniu śródmiąższowym), zapalenia ścięgien, pochewek ścięgnistych i kaletek maziowych",
+      "high_priority": true,
+      "page": 104,
+      "source": "str. 87–130",
+      "subcategory": "Zmiany pozastawowe"
+    },
+    {
+      "id": 160,
+      "category": "Reumatoidalne zapalenie stawów (RZS)",
+      "front": "Jakie są cechy charakterystyczne RZS rozpoznanego po 60. roku życia?",
+      "back": "• Ostry początek choroby\n• Spadek masy ciała, złe samopoczucie, obniżenie nastroju\n• Ból i obrzęk dużych stawów proksymalnych kończyn górnych (szczególnie stawu barkowego)\n• Rzadziej dochodzi do klasycznych deformacji w stawach rąk\n• Więcej objawów układowych\n• Czynnik reumatoidalny (RF) bywa niewykrywany",
+      "high_priority": true,
+      "page": 105,
+      "source": "str. 87–130",
+      "subcategory": "RZS po 60. r.ż."
+    },
+    {
+      "id": 161,
+      "category": "Reumatoidalne zapalenie stawów (RZS)",
+      "front": "Jakie grupy leków i metody leczenia stosuje się w terapii RZS?",
+      "back": "Farmakoterapia: NLPZ, glikokortykosteroidy (GKS), leki modyfikujące przebieg choroby (LMPCh) oraz leki biologiczne.\nLeczenie operacyjne (w szczególnych sytuacjach): wycięcie błony maziowej stawów (synowektomia) — zapobiega destrukcji powierzchni stawowej i zwiększa ruchomość.\nPonadto: rehabilitacja i zabiegi fizykoterapeutyczne (głównie ćwiczenia korekcyjne).",
+      "high_priority": true,
+      "page": 106,
+      "source": "str. 87–130",
+      "subcategory": "Leczenie"
+    },
+    {
+      "id": 162,
+      "category": "Reumatoidalne zapalenie stawów (RZS)",
+      "front": "Jakie ćwiczenia wykonuje się u chorego na RZS w ostrym okresie choroby, a jakie później?",
+      "back": "W ostrym okresie choroby wykonuje się ćwiczenia bierne, a później ćwiczenia w odciążeniu i czynne.",
+      "high_priority": true,
+      "page": 107,
+      "source": "str. 87–130",
+      "subcategory": "Postępowanie pielęgniarskie"
+    },
+    {
+      "id": 163,
+      "category": "Reumatoidalne zapalenie stawów (RZS)",
+      "front": "Kiedy w RZS powinny być wykonywane zabiegi pielęgnacyjno-higieniczne i terapeutyczne oraz jakie udogodnienia stosuje się w czynnościach codziennych?",
+      "back": "Zabiegi pielęgnacyjno-higieniczne i terapeutyczne powinny być wykonywane w trakcie działania środków przeciwbólowych.\nUdogodnienia chroniące stawy: naczynia z podwyższonym brzegiem, sztućce z pogrubionymi trzonkami, sprzęt odciążający (kule, podpórki, balkonik), krótkotrwałe usztywnienie stawu (nadzorowanie stosowania ortez), eliminacja ucisku na obrzęknięte stawy.",
+      "high_priority": true,
+      "page": 109,
+      "source": "str. 87–130",
+      "subcategory": "Postępowanie pielęgniarskie"
+    },
+    {
+      "id": 164,
+      "category": "Reumatoidalne zapalenie stawów (RZS)",
+      "front": "Jaka dieta jest zalecana pacjentowi z RZS i jakie działania edukacyjno-wspierające podejmuje pielęgniarka?",
+      "back": "Dieta: lekkostrawna, bogatobiałkowa, wzbogacana rybami i olejami roślinnymi.\nDziałania: wyjaśnienie istoty choroby i konieczności usprawniania, zachęcanie do terapii zajęciowej, nauka oszczędzającego trybu życia i obsługi sprzętu pomocniczego, doradzanie w funkcjonalnym urządzeniu mieszkania i zmianach architektonicznych.",
+      "high_priority": false,
+      "page": 110,
+      "source": "str. 87–130",
+      "subcategory": "Postępowanie pielęgniarskie"
+    },
+    {
+      "id": 165,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Co to są Wielkie Zespoły Geriatryczne (WPG / geriatric giants) i dlaczego stanowią istotny problem medyczny?",
+      "back": "To przewlekłe, wieloprzyczynowe zaburzenia prowadzące stopniowo do niesprawności funkcjonalnej i obniżenia jakości życia seniorów (ryzyko rośnie z wiekiem).\nProblem: pacjenci i opiekunowie często uznają je za „normalny” objaw starzenia się i nie zgłaszają ich personelowi medycznemu; ich leczenie bywa trudne, często jedynie objawowe.",
+      "high_priority": true,
+      "page": 111,
+      "source": "str. 87–130",
+      "subcategory": "Wielkie zespoły geriatryczne"
+    },
+    {
+      "id": 166,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Czym różni się fizjologiczne starzenie oka od zaćmy starczej?",
+      "back": "Fizjologiczne, nieodwracalne zmiany wieku to starcza dalekowzroczność (prezbiopia — wyczerpywanie się akomodacji soczewki) oraz mętnienie (opalizacja) soczewki. Natomiast zaćma starcza NIE jest objawem normalnego starzenia się — jest chorobą, którą należy rozpoznawać i leczyć.",
+      "high_priority": true,
+      "page": 111,
+      "source": "str. 87–130",
+      "subcategory": "Starzenie się narządów zmysłów"
+    },
+    {
+      "id": 167,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Wymień 4 najczęstsze zaburzenia wzroku u osób starszych.",
+      "back": "1. Zaćma (katarakta)\n2. Jaskra\n3. Zwyrodnienie plamki żółtej związane z wiekiem (AMD)\n4. Retinopatia cukrzycowa",
+      "high_priority": true,
+      "page": 111,
+      "source": "str. 87–130",
+      "subcategory": "Zaburzenia wzroku"
+    },
+    {
+      "id": 168,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Scharakteryzuj zaćmę (kataraktę): objawy i leczenie.",
+      "back": "Najczęstsza choroba soczewki u seniorów; nieleczona prowadzi do ślepoty.\nObjawy: rozmyty i przymglony obraz, spadek ostrości widzenia, mętnienie soczewki (źrenica może zmienić kolor z czarnego na szarobiały), widzenie światła niezaburzone, oczy NIE są przekrwione ani nie bolą.\nLeczenie: operacyjne (powszechny, bezpieczny zabieg znacząco poprawiający ostrość widzenia).",
+      "high_priority": true,
+      "page": 112,
+      "source": "str. 87–130",
+      "subcategory": "Zaburzenia wzroku"
+    },
+    {
+      "id": 169,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Scharakteryzuj jaskrę: przebieg, objawy, leczenie.",
+      "back": "Nieuleczalna choroba oczu; nagły atak może nieodwracalnie uszkodzić wzrok (kluczowe wczesne wykrycie).\n• Często wiąże się z nadciśnieniem tętniczym i podwyższonym ciśnieniem wewnątrzgałkowym\n• W większości przypadków rozwija się przewlekle i bezobjawowo\n• W ostrym ataku powoduje ból oka i zamglenie widzenia\nLeczenie: farmakologiczne i operacyjne.",
+      "high_priority": true,
+      "page": 112,
+      "source": "str. 87–130",
+      "subcategory": "Zaburzenia wzroku"
+    },
+    {
+      "id": 170,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Scharakteryzuj zwyrodnienie plamki żółtej związane z wiekiem (AMD): czynniki ryzyka, objawy, leczenie.",
+      "back": "AMD (Age-Related Macular Degeneration) występuje częściej u kobiet. Czynniki ryzyka: nadciśnienie tętnicze, palenie papierosów, wieloletnie narażenie na światło, otyłość i siedzący tryb życia.\nObjawy: skrzywienie tekstu podczas czytania (często pierwszy objaw), trudności w prowadzeniu auta i rozróżnianiu szczegółów, mgła/mroczki/rozmycie w centrum pola widzenia.\nLeczenie: farmakologiczne i operacyjne (zależnie od odmiany); brak leczenia prowadzi do ślepoty.",
+      "high_priority": true,
+      "page": 112,
+      "source": "str. 87–130",
+      "subcategory": "Zaburzenia wzroku"
+    },
+    {
+      "id": 171,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Na czym polega retinopatia cukrzycowa i jak się ją leczy?",
+      "back": "Groźne powikłanie cukrzycy uszkadzające naczynia krwionośne odżywiające oko. Wskutek niedokrwienia powstają nowe, słabe naczynia podatne na pękanie, co prowadzi do wybroczyn, a nawet krwotoku.\nPostępowanie: kontrola cukrzycy, a w poważniejszym stanie operacja oka.",
+      "high_priority": false,
+      "page": 113,
+      "source": "str. 87–130",
+      "subcategory": "Zaburzenia wzroku"
+    },
+    {
+      "id": 172,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Co to jest prezbiopia i czy jest uznawana za chorobę?",
+      "back": "Prezbiopia to starczowzroczność — naturalne zmiany fizjologiczne związane z wiekiem (NIE jest uznawana za chorobę). Można spowolnić jej postęp i korygować widzenie odpowiednio dobranymi szkłami korekcyjnymi.",
+      "high_priority": false,
+      "page": 113,
+      "source": "str. 87–130",
+      "subcategory": "Zaburzenia wzroku"
+    },
+    {
+      "id": 173,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Co to jest niedosłuch odbiorczy, jakie struktury ulegają uszkodzeniu i jakie są jego główne przyczyny?",
+      "back": "Najczęstszy z 3 głównych rodzajów ubytku słuchu (obok przewodzeniowego i mieszanego), zwykle trwały. Uszkodzeniu ulegają komórki rzęsate w uchu wewnętrznym (ślimaku) lub nerw słuchowy (połączenia nerwowe do mózgu).\nPrzyczyny: starzenie się (niedosłuch starczy — najczęstsza przyczyna), ekspozycja na hałas (pojedynczy huk lub długotrwała), niektóre leki, przyczyny genetyczne, powikłania w ciąży i okołoporodowe.",
+      "high_priority": true,
+      "page": 113,
+      "source": "str. 87–130",
+      "subcategory": "Zaburzenia słuchu"
+    },
+    {
+      "id": 174,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Czym charakteryzuje się typowy niedosłuch starczy u seniorów?",
+      "back": "Jest to łagodny ubytek słuchu typu odbiorczego o skrytym początku, obuuszny i symetryczny. Przejawia się przede wszystkim ograniczeniem słyszalności tonów o wysokiej częstotliwości, co utrudnia rozumienie mowy w hałasie.",
+      "high_priority": true,
+      "page": 111,
+      "source": "str. 87–130",
+      "subcategory": "Zaburzenia słuchu"
+    },
+    {
+      "id": 175,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Jaki procent informacji odbieramy wzrokiem i jakie zmysły wspomagają osobę niewidomą lub głuchoniewidomą?",
+      "back": "• Wzrokiem odbieramy ok. 80% wszystkich informacji.\n• Podstawowym sposobem komunikacji z osobą niewidomą jest słowo mówione; dodatkowym zmysłem do słowa pisanego (Braille) jest dotyk.\n• Zmysł dotykowo-ruchowy odgrywa najważniejszą rolę w orientacji przestrzennej.\n• U osób głuchoniewidomych (niepełnosprawność sprzężona) stosuje się alfabet dotykowy — dotykanie określonych punktów na dłoniowej powierzchni prawej ręki odpowiadających literom alfabetu.",
+      "high_priority": true,
+      "page": 114,
+      "source": "str. 87–130",
+      "subcategory": "Komunikacja — wzrok"
+    },
+    {
+      "id": 176,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Jakie są kluczowe zasady komunikacji werbalnej z osobą starszą o upośledzonym wzroku?",
+      "back": "• Rozpocząć od głośnego i wyraźnego przedstawienia się (imię i nazwisko)\n• Mówić bezpośrednio do pacjenta, normalnym tonem, pełnymi i jasnymi zdaniami\n• Nie unikać słów „zobacz”, „widzisz” (odbierane jako „dotknij”, „zapoznaj się”)\n• Każdorazowo informować o wejściu/wyjściu z sali oraz o zamierzonej/wykonywanej czynności\n• Opisywać wrażenia wzrokowe (np. skład i rozmieszczenie posiłku na tacy)\n• Zapewnić w miarę możliwości stały personel pielęgniarski",
+      "high_priority": true,
+      "page": 115,
+      "source": "str. 87–130",
+      "subcategory": "Komunikacja — wzrok"
+    },
+    {
+      "id": 177,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Jak zapewnić bezpieczne poruszanie się, przewodnictwo i aktywizację osobie niewidomej?",
+      "back": "• Zapoznać z topografią pomieszczeń (przejść drogę kilkukrotnie), nie przestawiać przedmiotów pacjenta\n• Stosować kontrastowe kolory (meble, ściany, dywany), dobre oświetlenie, oznakowanie krawędzi schodów i znaki orientacyjne (na odzieży, drzwiach)\n• Podczas prowadzenia niewidomy trzyma przewodnika w okolicach przedramienia (przewodnik myśli o całej wspólnej przestrzeni)\n• Aktywizacja: np. nauka samodzielnego jedzenia poprzedzona ćwiczeniami z „pustą tacą”, dostęp do radia, czytanie, duża czcionka lub Braille",
+      "high_priority": true,
+      "page": 115,
+      "source": "str. 87–130",
+      "subcategory": "Komunikacja — wzrok"
+    },
+    {
+      "id": 178,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Przy jakim progu (w dB) zaczynają się poważniejsze problemy słuchowe i jak wygląda rola aparatu w zależności od stopnia uszkodzenia?",
+      "back": "• Umiarkowane uszkodzenie (>40 dB): rozumienie mowy możliwe tylko w sprzyjających warunkach akustycznych; wskazany aparat słuchowy.\n• Znaczne uszkodzenie: aparat słuchowy jest niezbędny.\n• Głębokie uszkodzenie: aparat pomaga orientować się w dźwiękach otoczenia, ale rozumienie mowy jest możliwe jedynie przez odczytywanie z ruchu ust.",
+      "high_priority": true,
+      "page": 116,
+      "source": "str. 87–130",
+      "subcategory": "Komunikacja — słuch"
+    },
+    {
+      "id": 179,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Co to jest komunikacja totalna i jaki gest oznacza pytanie „słyszysz?”?",
+      "back": "Komunikacja totalna to metoda wykorzystująca wszystkie dostępne środki i sposoby porozumiewania się (słuchowe, migowe, ustne, pismo) z osobami niedosłyszącymi i niesłyszącymi.\nGest „słyszysz?”: dwukrotne dotknięcie palcem wskazującym swojej prawej ręki swojego prawego ucha.",
+      "high_priority": true,
+      "page": 116,
+      "source": "str. 87–130",
+      "subcategory": "Komunikacja — słuch"
+    },
+    {
+      "id": 180,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Jakie są zasady prawidłowej komunikacji z pacjentem starszym z upośledzonym słuchem?",
+      "back": "• Najpierw zwrócić na siebie uwagę i nawiązać kontakt wzrokowy (upewnić się co do aparatu)\n• Zachować odległość ok. 1 m, dobre oświetlenie twarzy i ust, ograniczyć hałas\n• Mówić nieco wolniej i głośniej, wyraźnie ale bez przesadnej artykulacji, w stronę ucha lepiej słyszącego\n• Stosować krótkie, precyzyjne zdania, pytania z zaimkami pytającymi, naturalne gesty i mimikę\n• Powtarzać komunikaty i sprawdzać zrozumienie (ew. zapisać dużymi drukowanymi literami)\n• Unikać dygresji; w grupie wyraźnie sygnalizować zmianę rozmówcy",
+      "high_priority": true,
+      "page": 117,
+      "source": "str. 87–130",
+      "subcategory": "Komunikacja — słuch"
+    },
+    {
+      "id": 181,
+      "category": "WPG: Zaburzenia wzroku i słuchu oraz komunikacja",
+      "front": "Czego należy UNIKAĆ w komunikacji z seniorem z niedosłuchem?",
+      "back": "• Mówienia zbyt głośno (szczególnie przy aparacie słuchowym — wywołuje dyskomfort)\n• Przesadnej mimiki i bardzo wolnego mówienia\n• Używania niezrozumiałych nazw\n• Odzywania się lub wołania stojąc za pacjentem\n• Zbyt długich rozmów wymagających odczytywania z ust (szybko męczy)",
+      "high_priority": true,
+      "page": 117,
+      "source": "str. 87–130",
+      "subcategory": "Komunikacja — słuch"
+    },
+    {
+      "id": 182,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jak zmieniają się parametry laboratoryjne (PWK, PZK, Na, Hb, Ht, Białko, MCV) w ODWODNIENIU izotonicznym, hipertonicznym i hipotonicznym?",
+      "back": "We wszystkich odwodnieniach: PZK ↓, Hb ↑, Białko ↑.\n• Izotoniczne: PWK N, PZK ↓, Na N, Hb ↑, Ht ↑, Białko ↑, MCV N\n• Hipertoniczne: PWK ↓, PZK ↓↓, Na ↑, Hb ↑, Ht ↑/N, Białko ↑, MCV ↓\n• Hipotoniczne: PWK ↑, PZK ↓, Na ↓, Hb ↑, Ht ↑↑, Białko ↑, MCV ↑",
+      "high_priority": true,
+      "page": 118,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka wodna — badania laboratoryjne"
+    },
+    {
+      "id": 183,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jak zmieniają się parametry laboratoryjne (PWK, PZK, Na, Hb, Ht, Białko, MCV) w PRZEWODNIENIU izotonicznym, hipertonicznym i hipotonicznym?",
+      "back": "We wszystkich przewodnieniach: PZK ↑, Hb ↓, Białko ↓.\n• Izotoniczne: PWK N, PZK ↑, Na N, Hb ↓, Ht ↓, Białko ↓, MCV N\n• Hipertoniczne: PWK ↓, PZK ↑, Na ↑, Hb ↓, Ht ↓↓, Białko ↓, MCV ↓\n• Hipotoniczne: PWK ↑, PZK ↑, Na ↓, Hb ↓, Ht ↓/N, Białko ↓, MCV ↑",
+      "high_priority": true,
+      "page": 118,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka wodna — badania laboratoryjne"
+    },
+    {
+      "id": 184,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Podaj przyczyny i objawy odwodnienia IZOTONICZNEGO.",
+      "back": "Przyczyny: nadmierna utrata płynów izotonicznych przez przewód pokarmowy i/lub nerki, utrata krwi, ucieczka płynów do przestrzeni trzeciej.\nObjawy: ↓ ciśnienia tętniczego, ↓ diurezy, tachykardia, zmiany czynności OUN (osłabienie, apatia, zwolnienie reakcji na bodźce zewnętrzne, śpiączka), wzmożone pragnienie.",
+      "high_priority": true,
+      "page": 118,
+      "source": "str. 87–130",
+      "subcategory": "Odwodnienie"
+    },
+    {
+      "id": 185,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Podaj definicję, przyczyny i objawy odwodnienia HIPERTONICZNEGO.",
+      "back": "Definicja: niedobór wolnej wody (utrata wody przewyższa utratę sodu).\nPrzyczyny: niedostateczne przyjmowanie wody; utrata wody przez skórę/płuca lub płynów hipotonicznych przez przewód pokarmowy (wodniste biegunki) i nerki (moczówka prosta, cukrzyca, tubulopatie).\nObjawy: silne pragnienie, suchość błon śluzowych i skóry, zaburzenia OUN (omamy, splątanie, niepokój, pobudzenie, drgawki, śpiączka), tachykardia, ↓ ciśnienia tętniczego i diurezy.",
+      "high_priority": true,
+      "page": 118,
+      "source": "str. 87–130",
+      "subcategory": "Odwodnienie"
+    },
+    {
+      "id": 186,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Podaj definicję, przyczyny i charakterystyczne objawy odwodnienia HIPOTONICZNEGO.",
+      "back": "Definicja: niedobór sodu (utrata sodu przewyższa utratę wody).\nPrzyczyny: utrata płynów izotonicznych wyrównywana płynami bezelektrolitowymi, utrata sodu przez nerki, zmiany organiczne w OUN, niewydolność kory nadnerczy.\nObjawy: związane z oligowolemią; zaburzenia neurologiczne (apatia, bóle głowy, nudności, zaburzenia świadomości, skłonność do drgawek); chorzy NIE skarżą się na pragnienie i często czują metaliczny smak w ustach.",
+      "high_priority": true,
+      "page": 118,
+      "source": "str. 87–130",
+      "subcategory": "Odwodnienie"
+    },
+    {
+      "id": 187,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Podaj przyczyny i objawy przewodnienia IZOTONICZNEGO.",
+      "back": "Przyczyny: niewydolność krążenia, marskość wątroby, nadmierna utrata białek przez przewód pokarmowy lub nerki, nadmierna podaż izotonicznego roztworu NaCl.\nObjawy: obrzęki.",
+      "high_priority": false,
+      "page": 119,
+      "source": "str. 87–130",
+      "subcategory": "Przewodnienie"
+    },
+    {
+      "id": 188,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Podaj przyczyny i objawy przewodnienia HIPERTONICZNEGO.",
+      "back": "Przyczyny: nadmierna podaż roztworów hiper- i izotonicznych NaCl u osób z ograniczoną czynnością nerek, nadmierna podaż hipertonicznych płynów elektrolitowych, picie wody morskiej.\nObjawy: obrzęki, niewydolność lewokomorowa, zaczerwienienie skóry, wzmożone pragnienie; przy znacznym przewodnieniu zaburzenia świadomości i śpiączka.",
+      "high_priority": false,
+      "page": 119,
+      "source": "str. 87–130",
+      "subcategory": "Przewodnienie"
+    },
+    {
+      "id": 189,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jak inaczej nazywa się przewodnienie HIPOTONICZNE? Podaj jego przyczyny i objawy.",
+      "back": "Inaczej: zatrucie wodne.\nPrzyczyny: nadmierna podaż płynów bezelektrolitowych u chorych ze zmniejszoną czynnością nerek lub ze zwiększonym wydzielaniem wazopresyny.\nObjawy (obrzęk komórek mózgowych): osłabienie, nudności, wymioty, brak łaknienia, splątanie, skurcze pojedynczych grup mięśniowych, drgawki, śpiączka, brak pragnienia.",
+      "high_priority": true,
+      "page": 119,
+      "source": "str. 87–130",
+      "subcategory": "Przewodnienie"
+    },
+    {
+      "id": 190,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jak definiuje się hipernatremię i jakie są jej stopnie nasilenia?",
+      "back": "Hipernatremia: stężenie sodu w surowicy >145 mmol/l.\n• Łagodna: 146–149 mmol/l\n• Umiarkowana: 150–169 mmol/l\n• Ciężka: ≥170 mmol/l",
+      "high_priority": true,
+      "page": 119,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka sodowa"
+    },
+    {
+      "id": 191,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Wymień 4 główne grupy przyczyn hipernatremii.",
+      "back": "1. Utrata czystej wody (gorączka, wzmożony katabolizm: nadczynność tarczycy, sepsa).\n2. Utrata hipotonicznych płynów: przez skórę (poty), przewód pokarmowy (wymioty, biegunki), nerki (moczówka prosta centralna/nerkowa, diureza osmotyczna — hiperglikemia, mannitol, mocznik).\n3. Niedostateczna podaż wody (nieprzytomni, małe dzieci, pensjonariusze opieki, uszkodzenie ośrodka pragnienia w OUN).\n4. Nadmierna podaż sodu (NaHCO3 w kwasicy mleczanowej/reanimacji, zatrucie solne, woda morska, zbyt wysokie Na w płynie dializacyjnym).",
+      "high_priority": false,
+      "page": 119,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka sodowa"
+    },
+    {
+      "id": 192,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jak definiuje się hiponatremię i jakie są jej stopnie nasilenia?",
+      "back": "Hiponatremia: stężenie sodu w surowicy <135 mmol/l.\n• Łagodna: 130–134 mmol/l\n• Umiarkowana: 125–129 mmol/l\n• Ciężka: <125 mmol/l",
+      "high_priority": true,
+      "page": 120,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka sodowa"
+    },
+    {
+      "id": 193,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Wymień przyczyny hiponatremii w zależności od wolemii (hipo-, izo- i hiperwolemia).",
+      "back": "• Z hipowolemią (utrata Na i wody): przewód pokarmowy (wymioty, biegunka), nerki (diuretyki, diureza osmotyczna — cukrzyca, mannitol), skóra (oparzenia), utrata do trzeciej przestrzeni.\n• Z izowolemią: niedoczynność tarczycy, niedoczynność kory nadnerczy, polidypsja psychogenna, leki moczopędne.\n• Z hiperwolemią: niewydolność krążenia, marskość wątroby, zespół nerczycowy, niewydolność nerek.",
+      "high_priority": true,
+      "page": 120,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka sodowa"
+    },
+    {
+      "id": 194,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jakie są objawy hipernatremii i hiponatremii?",
+      "back": "• Hipernatremia — objawy neurologiczne: drżenia, wzmożenie odruchów, drgawki, splątanie, ataksja, zaburzenia świadomości, śpiączka.\n• Hiponatremia — objawy choroby podstawowej; niespecyficzne (ogólne osłabienie, wyczerpanie); neurologiczne (zaburzenia orientacji, drgawki, śpiączka).",
+      "high_priority": false,
+      "page": 120,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka sodowa"
+    },
+    {
+      "id": 195,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jaka jest norma potasu w surowicy oraz stopnie hiperkaliemii?",
+      "back": "Norma K+: 3,6–5,2 mmol/l.\nHiperkaliemia (>5,2 mmol/l):\n• Łagodna: 5,3–5,9 mmol/l\n• Umiarkowana: 6,0–6,4 mmol/l\n• Ciężka: >6,5 mmol/l",
+      "high_priority": true,
+      "page": 120,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka potasowa"
+    },
+    {
+      "id": 196,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Wymień 3 główne przyczyny hiperkaliemii.",
+      "back": "1. Upośledzone wydalanie potasu przez nerki (ostre uszkodzenie nerek, zaawansowana PChN).\n2. Nadmierna podaż potasu (suplementy, pokarmy bogate w potas).\n3. Uwalnianie potasu z komórek: rozpad guza nowotworowego lub komórek białaczkowych, hemoliza (rozpad erytrocytów, dużych krwiaków), kwasica cukrzycowa z niedoboru insuliny, kwasica metaboliczna (zatrucie, sepsa).",
+      "high_priority": true,
+      "page": 120,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka potasowa"
+    },
+    {
+      "id": 197,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jakie są stopnie hipokaliemii i jej główne przyczyny?",
+      "back": "Hipokaliemia (<3,6 mmol/l):\n• Łagodna: 3,1–3,5 mmol/l\n• Umiarkowana: 2,5–3,0 mmol/l\n• Ciężka: <2,5 mmol/l\nPrzyczyny: leki moczopędne (diuretyki); utrata z przewodu pokarmowego (biegunki, nadużywanie środków przeczyszczających, wymioty, przetoki jelitowe, gruczolak kosmkowy jelita grubego); obfite pocenie się; długotrwała mała podaż w diecie (przewlekłe niedożywienie).",
+      "high_priority": true,
+      "page": 121,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka potasowa"
+    },
+    {
+      "id": 198,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jakie są objawy HIPERKALIEMII (w tym zmiany w EKG)?",
+      "back": "• Osłabienie mięśni mogące przechodzić w porażenie wiotkie\n• Kardiotoksyczność (zaburzenia przewodnictwa), opóźnienie przewodnictwa AV, asystolia lub migotanie komór\n• EKG: skrócenie QT, wysokie spiczaste załamki T, wydłużenie czasu trwania zespołów QRS\n• Upośledzone wydalanie H+ z moczem → kwasica metaboliczna",
+      "high_priority": true,
+      "page": 121,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka potasowa"
+    },
+    {
+      "id": 199,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jakie są objawy HIPOKALIEMII (w tym zmiany w EKG)?",
+      "back": "• Osłabienie siły mięśniowej, upośledzenie skurczu mięśni gładkich (zaparcia, niedrożność porażenna jelit)\n• Zaburzenia rytmu (dodatkowe pobudzenia komorowe, częstoskurcze, migotanie przedsionków)\n• EKG: spłaszczenie załamka T, obniżenie odcinka ST, fala U, wydłużenie odcinka QT\n• Upośledzenie funkcji nerek (defekt zagęszczania moczu)\n• Układ nerwowy: parestezje, nadpobudliwość, apatia, zaburzenia koncentracji, senność, nadmierne pragnienie, nietolerancja zimna\n• Alkaloza nieoddechowa",
+      "high_priority": true,
+      "page": 121,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka potasowa"
+    },
+    {
+      "id": 200,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jaka jest norma wapnia w surowicy oraz definicje i stopnie hiperkalcemii i hipokalcemii?",
+      "back": "Norma Ca: 2,25–2,5 mmol/l.\nHiperkalcemia (>2,5 mmol/l):\n• Łagodna: <2,8 mmol/l\n• Umiarkowana: 2,8–3,5 mmol/l\n• Ciężka: >3,5 mmol/l\nHipokalcemia: <2,2 mmol/l.",
+      "high_priority": true,
+      "page": 121,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka wapniowa"
+    },
+    {
+      "id": 201,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Wymień 3 główne przyczyny hiperkalcemii oraz nowotwory najczęściej ją wywołujące.",
+      "back": "1. Nadczynność przytarczyc (nadmiar PTH → ↑ wchłaniania Ca w jelitach, ↓ wydalania przez nerki).\n2. Choroba nowotworowa (przerzuty do kości lub produkcja białka PTH-podobnego) — najczęściej: szpiczak plazmocytowy, białaczka, chłoniak, rak sutka, nerki, płuca, żołądka lub jelita.\n3. Unieruchomienie w łóżku (uwalnianie Ca z kości).",
+      "high_priority": true,
+      "page": 122,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka wapniowa"
+    },
+    {
+      "id": 202,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Wymień 3 główne przyczyny hipokalcemii.",
+      "back": "1. Niedobór parathormonu (PTH) — po chirurgicznym usunięciu przytarczyc (np. operacja tarczycy), radioterapii szyi, przerzutach nowotworowych, chorobach autoimmunologicznych, sarkoidozie, amyloidozie.\n2. Niewydolność nerek (zwykle dializowani).\n3. Zbyt duże stężenie fosforu we krwi lub leki hamujące przytarczyce (kalcymimetyki) stosowane we wtórnej nadczynności przytarczyc.",
+      "high_priority": true,
+      "page": 122,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka wapniowa"
+    },
+    {
+      "id": 203,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jakie są objawy HIPERKALCEMII (w tym zmiany w EKG)?",
+      "back": "• Ogólne: osłabienie, zmęczenie, utrata masy ciała, świąd\n• Nerkowe: odwodnienie, poliuria z polidypsją, hiperkalciuria, hiperkaliuria, niewydolność nerek\n• Pokarmowe: nudności, wymioty, dysfagia, zaparcia, niedrożność, choroba wrzodowa, zapalenie trzustki, kamica żółciowa\n• Krążeniowe: zaburzenia rytmu, nadciśnienie, nadwrażliwość na glikozydy naparstnicy; EKG: wydłużenie PQ, skrócenie QT, szeroki załamek T\n• Neurologiczne: bóle głowy, zaburzenia orientacji, spowolnienie psychoruchowe, osłabienie odruchów, senność, śpiączka",
+      "high_priority": true,
+      "page": 122,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka wapniowa"
+    },
+    {
+      "id": 204,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jakie są objawy HIPOKALCEMII?",
+      "back": "• Jawna i utajona tężyczka (samoistne skurcze mięśni, nadmierna pobudliwość nerwowo-mięśniowa)\n• Równoważniki tężyczki (skurcze powiek, krtani, naczyń palców, wieńcowych, trzewnych, mózgowych — utrata przytomności, migrena)\n• Zmiany psychiczne (depresja, psychoza) i neurologiczne (parkinsonizm, pląsawica)\n• Zmiany troficzne skóry, łamliwość włosów i paznokci, hipoplazja szkliwa\n• Zespół Raynauda\n• Zaburzenia żołądkowo-jelitowe (zespół złego wchłaniania)",
+      "high_priority": true,
+      "page": 122,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka wapniowa"
+    },
+    {
+      "id": 205,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jaka jest norma magnezu w surowicy oraz co charakteryzuje hipermagnezemię?",
+      "back": "Norma Mg: 0,65–1,2 mmol/l.\nHipermagnezemia występuje niezwykle rzadko.\nPrzyczyny: nadmiar w diecie (zbyt intensywna suplementacja) i zaburzenie funkcji nerek.\nObjawy: zaburzenia siły mięśniowej i czucia, zaburzenia rytmu serca.\nLeczenie: intensywna stymulacja usuwania magnezu.",
+      "high_priority": false,
+      "page": 123,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka magnezowa"
+    },
+    {
+      "id": 206,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Dlaczego diagnostyka hipomagnezemii jest trudna? Podaj jej przyczyny, objawy i leczenie.",
+      "back": "Diagnostyka jest trudna, ponieważ magnez jest jonem wewnątrzkomórkowym i dopiero duże zmiany w organizmie są widoczne w badaniach laboratoryjnych.\nPrzyczyny: niedobór w diecie, zaburzenia wchłaniania, nadmierna utrata z moczem lub przez układ pokarmowy.\nObjawy (przy dużych wahaniach): zaburzenia rytmu serca, osłabienie i skurcze mięśni.\nLeczenie: dieta/tabletki; w groźnych objawach (zwłaszcza zaburzenia rytmu serca) — dożylne sole magnezu.",
+      "high_priority": true,
+      "page": 123,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka magnezowa"
+    },
+    {
+      "id": 207,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jaka jest norma fosforanów w surowicy oraz jakie są przyczyny, objawy i leczenie hiperfosfatemii?",
+      "back": "Norma fosforanów: 0,9–1,6 mmol/l.\nPrzyczyny hiperfosfatemii: najczęstsza — niewydolność nerek; rzadziej — niedoczynność przytarczyc.\nObjawy: często w ogóle nie występują (dominują objawy choroby podstawowej).\nLeczenie: usunięcie przyczyny, ograniczenie fosforanów w diecie, substancje wiążące fosforany w przewodzie pokarmowym.",
+      "high_priority": false,
+      "page": 123,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka fosforanowa"
+    },
+    {
+      "id": 208,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Podaj przyczyny, objawy i leczenie hipofosfatemii.",
+      "back": "Przyczyny: zwykle niedobór w diecie, rzadziej zaburzenia wchłaniania lub utrata przez nerki.\nObjawy (zaburzenie procesów energetycznych): osłabienie lub porażenie mięśni (skurcze), objawy z układu nerwowego (drgawki, niekiedy śpiączka).\nLeczenie: suplementacja (zwykle doustna) i leczenie przyczynowe.",
+      "high_priority": false,
+      "page": 124,
+      "source": "str. 87–130",
+      "subcategory": "Gospodarka fosforanowa"
+    },
+    {
+      "id": 209,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Podaj prawidłowe wartości gazometrii krwi TĘTNICZEJ: pH, PaCO2, PaO2, SaO2.",
+      "back": "• pH: 7,35–7,45\n• PaCO2: 32–45 mm Hg (4,27–6,00 kPa)\n• PaO2: 75–100 mm Hg\n• SaO2: 95–98%",
+      "high_priority": true,
+      "page": 124,
+      "source": "str. 87–130",
+      "subcategory": "Gazometria — normy"
+    },
+    {
+      "id": 210,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Podaj prawidłowe wartości gazometrii: HCO3- akt, HCO3- std, BE, ctCO2 oraz parametry krwi ŻYLNEJ (PvCO2, PvO2, SvO2).",
+      "back": "• HCO3- akt: 21–27 mmol/l\n• HCO3- std: 24 (21–25) mmol/l\n• BE (nadmiar zasad): od -2,3 do +2,3 mEq/l\n• ctCO2: 22–28 mmol/l (47–60,5% obj.)\nKrew żylna:\n• PvCO2: 45–47 mm Hg\n• PvO2: 35–40 mm Hg\n• SvO2: 70–75%",
+      "high_priority": true,
+      "page": 124,
+      "source": "str. 87–130",
+      "subcategory": "Gazometria — normy"
+    },
+    {
+      "id": 211,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jak wyglądają wartości pH, pCO2 i HCO3- w kwasicy i zasadowicy ODDECHOWEJ (niewyrównanej, częściowo i całkowicie wyrównanej)?",
+      "back": "Kwasica oddechowa:\n• niewyrównana: pH ↓, pCO2 ↑, HCO3- N\n• częściowo wyrównana: pH ↓, pCO2 ↑, HCO3- ↑\n• całkowicie wyrównana: pH N, pCO2 ↑, HCO3- ↑\nZasadowica oddechowa:\n• niewyrównana: pH ↑, pCO2 ↓, HCO3- N\n• częściowo wyrównana: pH ↑, pCO2 ↓, HCO3- ↓\n• całkowicie wyrównana: pH N, pCO2 ↓, HCO3- ↓",
+      "high_priority": true,
+      "page": 125,
+      "source": "str. 87–130",
+      "subcategory": "Równowaga kwasowo-zasadowa"
+    },
+    {
+      "id": 212,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Jak wyglądają wartości pH, pCO2 i HCO3- w kwasicy i zasadowicy METABOLICZNEJ oraz w zaburzeniach MIESZANYCH?",
+      "back": "Kwasica metaboliczna:\n• niewyrównana: pH ↓, pCO2 N, HCO3- ↓\n• częściowo wyrównana: pH ↓, pCO2 ↓, HCO3- ↓\n• całkowicie wyrównana: pH N, pCO2 ↓, HCO3- ↓\nZasadowica metaboliczna:\n• niewyrównana: pH ↑, pCO2 N, HCO3- ↑\n• częściowo wyrównana: pH ↑, pCO2 ↑, HCO3- ↑\n• całkowicie wyrównana: pH N, pCO2 ↑, HCO3- ↑\nZaburzenia mieszane:\n• kwasica metab. + oddech.: pH ↓, pCO2 ↑, HCO3- ↓\n• zasadowica metab. + oddech.: pH ↑, pCO2 ↓, HCO3- ↑",
+      "high_priority": true,
+      "page": 125,
+      "source": "str. 87–130",
+      "subcategory": "Równowaga kwasowo-zasadowa"
+    },
+    {
+      "id": 213,
+      "category": "Choroby nowotworowe u osób starszych i opieka pielęgniarska",
+      "front": "Na czym polega proces starzenia się i jaki jest jego związek z karcynogenezą?",
+      "back": "Starzenie się to naturalny, fizjologiczny proces polegający na obniżaniu zdolności do samoregeneracji i odtwarzania komórek (spadek funkcjonalności tkanek i narządów).\nZmiany w starzejących się komórkach naśladują karcynogenezę — nie czyni to ich od razu nowotworowymi, ale zwiększa ryzyko rozwoju nowotworu pod wpływem czynników karcynogennych (stres, obniżenie odporności, infekcje, urazy, środki chemiczne).",
+      "high_priority": false,
+      "page": 125,
+      "source": "str. 87–130",
+      "subcategory": "Starzenie a karcynogeneza"
+    },
+    {
+      "id": 214,
+      "category": "Choroby nowotworowe u osób starszych i opieka pielęgniarska",
+      "front": "Jaki odsetek pacjentów onkologicznych stanowią osoby po 60. r.ż. i które miejsce zajmują nowotwory w geriatrii?",
+      "back": "Ok. 60–70% pacjentów onkologicznych to osoby po 60. roku życia (prognozuje się podwojenie liczby rozpoznań w ciągu 15–20 lat).\nNowotwory znajdują się w grupie najczęściej diagnozowanych chorób w geriatrii — zaraz po chorobach układu sercowo-naczyniowego, degeneracyjnych mózgu i układu kostno-stawowego.",
+      "high_priority": true,
+      "page": 126,
+      "source": "str. 87–130",
+      "subcategory": "Epidemiologia"
+    },
+    {
+      "id": 215,
+      "category": "Choroby nowotworowe u osób starszych i opieka pielęgniarska",
+      "front": "Wymień najczęściej rozpoznawane nowotwory u osób starszych (z charakterystyką wiekową/płciową).",
+      "back": "1. Rak płuc (ok. 30% chorych >60 r.ż., szczyt 60–70 lat)\n2. Rak piersi/sutka (wzrost >50 r.ż., 4x częściej w wieku 60–79 lat)\n3. Rak żołądka, trzustki, jelit — głównie jelita grubego (wzrost >80 r.ż.)\n4. Rak gruczołu krokowego (co 4. mężczyzna >70 r.ż.)\n5. Rak nerki i pęcherza moczowego (wzrost >60 r.ż., częściej u mężczyzn)\n6. Rak narządów rodnych (macicy, jajników, sromu — wzrost >50 r.ż.)\n7. Szpiczak mnogi (najczęściej >50 r.ż.)\n8. Przewlekła białaczka limfocytowa (głównie >60 r.ż.)\n9. Nowotwory skóry (z wyjątkiem czerniaka)",
+      "high_priority": true,
+      "page": 126,
+      "source": "str. 87–130",
+      "subcategory": "Epidemiologia"
+    },
+    {
+      "id": 216,
+      "category": "Choroby nowotworowe u osób starszych i opieka pielęgniarska",
+      "front": "Czym cechuje się przebieg nowotworów u seniorów, jaki jest wczesny czuły marker i jaki jest najpoważniejszy błąd diagnostyczny?",
+      "back": "• Przebieg często subkliniczny („niepełnoobrazowy”) przez wielochorobowość i polipragmazję.\n• Czuły, wczesny marker: niedobór żelaza (poprzedzający niedokrwistość) — badanie podstawowe w geriatrii. Także przewlekające się/nawracające infekcje.\n• Najpoważniejszy błąd diagnostyczny: przypisywanie wszelkich dolegliwości i zaburzeń wiekowi. („Zdrowa starość nie boli, nie zapomina, nie dokucza i funkcjonuje samodzielnie, choć w swoim indywidualnym rytmie.”)",
+      "high_priority": true,
+      "page": 126,
+      "source": "str. 87–130",
+      "subcategory": "Objawy i diagnostyka"
+    },
+    {
+      "id": 217,
+      "category": "Choroby nowotworowe u osób starszych i opieka pielęgniarska",
+      "front": "Czym jest Całościowa Ocena Geriatryczna (COG), kto ją przeprowadza i jaką rolę pełni w onkologii?",
+      "back": "COG to kompleksowa ocena pacjenta wykrywająca zaburzenia kliniczne, funkcjonalne, psychiczne i socjalne oraz określająca wiek funkcjonalny (nie metrykalny).\nW onkologii pozwala wyodrębnić chorych mogących otrzymać pełną terapię (bez ↑ ryzyka powikłań) od kwalifikujących się jedynie do leczenia paliatywnego oraz zoptymalizować stan pacjenta przed terapią.\nPrzeprowadzana w oddziałach geriatrycznych przez zespół: geriatrzy, fizjoterapeuci, psycholog, pielęgniarki i często inni specjaliści (neurolog, psychiatra, okulista, ortopeda).",
+      "high_priority": true,
+      "page": 127,
+      "source": "str. 87–130",
+      "subcategory": "Całościowa Ocena Geriatryczna (COG)"
+    },
+    {
+      "id": 218,
+      "category": "Choroby nowotworowe u osób starszych i opieka pielęgniarska",
+      "front": "Wymień 8 obszarów opieki pielęgniarskiej nad pacjentem z chorobą nowotworową.",
+      "back": "1. Edukacja zdrowotna, promocja zdrowia i profilaktyka\n2. Diagnostyka schorzeń onkologicznych\n3. Ambulatoryjne zabiegi diagnostyczno-lecznicze\n4. Opieka pielęgniarska w chirurgii (okres przed- i pooperacyjny)\n5. Opieka w trakcie leczenia systemowego\n6. Rola i zadania w trakcie teleradioterapii\n7. Wsparcie psychologiczne i udział w rehabilitacji onkologicznej\n8. Opieka paliatywna i terminalna",
+      "high_priority": true,
+      "page": 127,
+      "source": "str. 87–130",
+      "subcategory": "Opieka pielęgniarska"
+    },
+    {
+      "id": 219,
+      "category": "Choroby nowotworowe u osób starszych i opieka pielęgniarska",
+      "front": "Na czym polega rola pielęgniarki w edukacji/profilaktyce nowotworów oraz w diagnostyce onkologicznej?",
+      "back": "Edukacja i profilaktyka (podniesienie świadomości): wytworzenie nawyków prozdrowotnych, nauka dostrzegania objawów alarmowych i ścieżki diagnostycznej, minimalizowanie lęku, upowszechnianie badań profilaktycznych, zwiększenie wczesnej wykrywalności.\nDiagnostyka: przygotowanie psychiczne i fizyczne chorego, przygotowanie sprzętu/materiałów, pomoc i asystowanie w badaniach, opieka w trakcie i po badaniu, edukacja po zabiegu.",
+      "high_priority": false,
+      "page": 127,
+      "source": "str. 87–130",
+      "subcategory": "Opieka pielęgniarska — profilaktyka i diagnostyka"
+    },
+    {
+      "id": 220,
+      "category": "Choroby nowotworowe u osób starszych i opieka pielęgniarska",
+      "front": "Jakie są zadania pielęgniarki w ambulatoryjnych zabiegach diagnostyczno-leczniczych?",
+      "back": "• Edukacja zdrowotna, promocja zdrowia i profilaktyka\n• Asystowanie przy specjalistycznych badaniach i zabiegach diagnostyczno-leczniczych\n• Opieka nad pacjentem przed, w trakcie i po świadczeniach\n• Pobieranie materiału do badań laboratoryjnych, mikrobiologicznych i cytologicznych\n• Wykonywanie zabiegów pielęgniarskich i realizacja świadczeń leczniczych",
+      "high_priority": false,
+      "page": 128,
+      "source": "str. 87–130",
+      "subcategory": "Opieka pielęgniarska — ambulatorium"
+    },
+    {
+      "id": 221,
+      "category": "Choroby nowotworowe u osób starszych i opieka pielęgniarska",
+      "front": "Na czym polega opieka pielęgniarska w okresie PRZEDOPERACYJNYM u pacjenta onkologicznego?",
+      "back": "• Wsparcie, komfort psychiczny i fizyczny, odpowiedzi na pytania, rozwiązywanie problemów związanych z chorobą\n• Edukacja pacjenta przed zabiegiem\n• Informacje o monitorowaniu bólu pooperacyjnego\n• Przygotowanie układów: oddechowego, pokarmowego, skóry; profilaktyka zakrzepowo-zatorowa; zapewnienie snu i wypoczynku; podanie premedykacji na zlecenie anestezjologa",
+      "high_priority": false,
+      "page": 128,
+      "source": "str. 87–130",
+      "subcategory": "Opieka pielęgniarska — chirurgia"
+    },
+    {
+      "id": 222,
+      "category": "Choroby nowotworowe u osób starszych i opieka pielęgniarska",
+      "front": "Na czym polega opieka pielęgniarska w okresie POOPERACYJNYM u pacjenta onkologicznego?",
+      "back": "• Obserwacja stanu świadomości, zabarwienia skóry i błon śluzowych, kontrola parametrów życiowych i diurezy\n• Pielęgnacja rany, ocena opatrunków i drenaży, zwalczanie bólu, zapobieganie wymiotom\n• Nawodnienie, odżywienie, uzupełnianie elektrolitów, monitorowanie perystaltyki jelit i brzucha\n• Higiena osobista, pielęgnacja skóry, profilaktyka przeciwodleżynowa, rehabilitacja oddechowa, profilaktyka zakrzepowego zapalenia żył\n• Właściwe ułożenie, wczesne uruchamianie i rehabilitacja\n• Przygotowanie do życia po operacji, samoopieki i powrotu do ról społecznych",
+      "high_priority": false,
+      "page": 128,
+      "source": "str. 87–130",
+      "subcategory": "Opieka pielęgniarska — chirurgia"
+    },
+    {
+      "id": 223,
+      "category": "Choroby nowotworowe u osób starszych i opieka pielęgniarska",
+      "front": "Jakie są kluczowe zadania pielęgniarki podczas leczenia systemowego oraz teleradioterapii?",
+      "back": "Leczenie systemowe: zindywidualizowana, kompleksowa opieka; stały nadzór nad chorym i prawidłowym, bezpiecznym podawaniem leków przeciwnowotworowych; prawidłowe założenie kaniuli dożylnej obwodowej oraz pielęgnacja miejsca wkłucia lub portu naczyniowego.\nTeleradioterapia: przygotowanie i pielęgnowanie pacjenta podczas terapii; edukacja w zakresie pielęgnacji skóry w obszarze napromienianym i stosowanie algorytmów postępowania w poszczególnych stopniach wczesnego skórnego odczynu popromiennego.",
+      "high_priority": true,
+      "page": 129,
+      "source": "str. 87–130",
+      "subcategory": "Opieka pielęgniarska — leczenie systemowe i teleradioterapia"
+    },
+    {
+      "id": 224,
+      "category": "Choroba zwyrodnieniowa stawów (ChZS)",
+      "front": "Porównaj czas trwania sztywności porannej w ChZS i w RZS (według materiałów).",
+      "back": "• ChZS: sztywność poranna trwa ok. 30 minut (występuje też sztywność po odpoczynku).\n• RZS: sztywność poranna utrzymuje się do 1 godziny.",
+      "high_priority": true,
+      "page": 88,
+      "source": "str. 87–130",
+      "subcategory": "Porównanie ChZS vs RZS"
+    },
+    {
+      "id": 225,
+      "category": "Zaburzenia gospodarki wodno-elektrolitowej i gazometria",
+      "front": "Porównaj zmiany w EKG w hiperkaliemii, hipokaliemii i hiperkalcemii.",
+      "back": "• Hiperkaliemia: skrócenie QT, wysokie spiczaste załamki T, wydłużenie zespołów QRS.\n• Hipokaliemia: spłaszczenie załamka T, obniżenie odcinka ST, fala U, wydłużenie odcinka QT.\n• Hiperkalcemia: wydłużenie odstępu PQ, skrócenie QT, szeroki załamek T.",
+      "high_priority": true,
+      "page": 121,
+      "source": "str. 87–130",
+      "subcategory": "Porównanie EKG"
+    }
+  ]
+}
